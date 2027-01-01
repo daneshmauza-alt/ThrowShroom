@@ -1,0 +1,15 @@
+# Rojo output
+/*.rbxl
+/*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+/sourcemap.json
+
+# Installed Wally packages
+/Packages/
+/DevPackages/
+/ServerPackages/
+
+# OS metadata
+.DS_Store
+Thumbs.db
