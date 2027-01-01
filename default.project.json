@@ -14,6 +14,7 @@
     },
     "ReplicatedStorage": {
       "Lempar": { "$className": "RemoteEvent" },
+      "CollectionLayout": { "$path": "CollectionLayout.luau" },
       "ThrowRules": { "$path": "ThrowRules.luau" },
       "SporeVFX": { "$path": "SporeVFX.luau" },
       "AnimalConfig": { "$path": "AnimalConfig.luau" }

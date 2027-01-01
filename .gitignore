@@ -4,3 +4,8 @@ __pycache__/
 *.blend1
 assets/day4/backups/
 assets/day4/map/_backup_*/
+
+# Third-party source packs and audio without redistribution rights
+/assets/ui/simulator_ui_kit_lite/
+/assets/audio/CozySoundSamplerFree/
+/assets/audio/Lily-Paddling Down the Stream.wav

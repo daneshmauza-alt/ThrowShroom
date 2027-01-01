@@ -225,4 +225,37 @@ test("every canonical counter rejects corrupt values", function()
 		assert(Data.read(value) == nil, "Corrupt counter accepted for " .. species.Name)
 	end
 end)
+
+test("join retries a live lease until the previous server releases", function()
+	local store, _, load, deadline = fixture()
+	local old = load(1, "old")
+	store:Collect(old, {})
+	local joining = store:Open(1, "new")
+	local retries = 0
+	assert(store:LoadOnJoin(joining, function()
+		retries += 1
+		assert(joining.state == "Retrying" and not store:CanCollect(joining))
+		assert(store:Save(old, true, deadline()))
+	end))
+	assert(retries == 1 and store:CanCollect(joining) and joining.data.Collection.BriarRabbit == 1)
+end)
+
+test("join stops on invalid schema, cancellation, and retry deadline", function()
+	local store, mock, load = fixture()
+	mock.records.Player_1 = { SchemaVersion = 999 }
+	local invalid = store:Open(1, "new")
+	assert(not store:LoadOnJoin(invalid, function() error("Retried corrupt data") end))
+	assert(invalid.error == "UnsupportedSchema" and mock.calls == 1)
+	load(2, "old")
+	local leaving = store:Open(2, "leaving")
+	assert(not store:LoadOnJoin(leaving, function() leaving.closing = true end))
+	assert(not leaving.data)
+	local waiting = store:Open(2, "waiting")
+	local start = store.runtime.clock()
+	assert(not store:LoadOnJoin(waiting, function()
+		mock.records.Player_2.Session.ExpiresAt = store.runtime.now() + Config.LeaseSeconds
+	end))
+	assert(waiting.state == "LoadError" and not waiting.data)
+	assert(store.runtime.clock() - start <= Config.LeaseSeconds + Config.LoadRetrySeconds)
+end)
 print("Persistence tests passed: " .. tests)

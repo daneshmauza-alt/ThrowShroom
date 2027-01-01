@@ -7,11 +7,18 @@ local gui = player:WaitForChild("PlayerGui"):WaitForChild("CollectionUI")
 local window = gui.Window
 local config = require(game:GetService("ReplicatedStorage"):WaitForChild("AnimalConfig"))
 window.GroupTransparency = 1
-window.Card.Size = UDim2.new(1, -32, 0, 124)
+local collectionLayout = require(game:GetService("ReplicatedStorage"):WaitForChild("CollectionLayout"))
 local speciesList = Instance.new("ScrollingFrame")
 speciesList.Name = "SpeciesList"
-speciesList.Position = UDim2.new(0, 16, 0, 200)
-speciesList.Size = UDim2.new(1, -32, 1, -260)
+local function resizeList()
+	local cardHeight, listTop, listHeight = collectionLayout(window.AbsoluteSize.Y)
+	window.Card.Visible = cardHeight > 0
+	window.Card.Size = UDim2.new(1, -32, 0, cardHeight)
+	speciesList.Position = UDim2.fromOffset(16, listTop)
+	speciesList.Size = UDim2.new(1, -32, 0, listHeight)
+end
+window:GetPropertyChangedSignal("AbsoluteSize"):Connect(resizeList)
+resizeList()
 speciesList.CanvasSize = UDim2.new()
 speciesList.AutomaticCanvasSize = Enum.AutomaticSize.Y
 speciesList.ScrollBarThickness = 6
@@ -45,6 +52,7 @@ for _, species in config.Species do
 end
 local open, activeTween = false, nil
 local messages = {
+	Retrying = "Menunggu data. Server akan mencoba lagi otomatis.",
 	Loading = "Memuat koleksi...",
 	Saved = "Koleksi tersimpan.",
 	Pending = "Perubahan belum tersimpan. Simpan otomatis aktif.",

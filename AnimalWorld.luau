@@ -199,8 +199,11 @@ function World:Claim(target)
 end
 
 function World:Respawn(target)
-	target.claimed = false
-	self:_spawn(target)
+	-- An in-flight throw may still reference the claimed animal.
+	local replacement = table.clone(target)
+	replacement.model = nil
+	replacement.claimed = false
+	self:_spawn(replacement)
 end
 
 return World

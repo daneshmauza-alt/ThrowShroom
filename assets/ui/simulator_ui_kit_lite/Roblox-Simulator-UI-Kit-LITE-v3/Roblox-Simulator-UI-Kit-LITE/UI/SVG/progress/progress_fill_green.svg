@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="64" viewBox="0 0 400 64">
-<defs><linearGradient id="lg1799" gradientUnits="userSpaceOnUse" x1="8.00" y1="10.00" x2="8.00" y2="54.00"><stop offset="0" stop-color="#89e499" stop-opacity="1"/><stop offset="0.5" stop-color="#41D35B" stop-opacity="1"/><stop offset="1" stop-color="#35ad4b" stop-opacity="1"/></linearGradient><clipPath id="cp1800"><rect x="8.00" y="10.00" width="384.00" height="44.00" rx="18.00"/></clipPath><linearGradient id="lg1801" gradientUnits="userSpaceOnUse" x1="8.00" y1="10.00" x2="8.00" y2="32.00"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.75"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/></linearGradient></defs>
-<rect x="8.00" y="10.00" width="384.00" height="44.00" rx="18.00" fill="url(#lg1799)" stroke="#247432" stroke-width="4.00" stroke-linejoin="round"/>
-<rect clip-path="url(#cp1800)" x="14.16" y="13.96" width="371.68" height="14.08" rx="7.04" fill="url(#lg1801)"/>
-</svg>

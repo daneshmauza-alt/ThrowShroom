@@ -16,7 +16,9 @@ Status: kandidat. Belum ada yang diimpor ke place. Link dicek 200 OK (20 Des).
 | [Yuruzuu's Open Source VFX](https://devforum.roblox.com/t/yuruzuus-open-source-vfx/1840021) | Yuruzuu | Gratis; kredit tidak wajib, jangan mengaku pembuat | ParticleEmitter (healing dll). Bukan khusus spora — ganti warna/buat ulang |
 | [Free Roblox Nature Game Kit](https://forja.us/marketplace/free-assets/kits/nature) | Koleksi 4 kreator, kurasi Forja | Kit gratis; lisensi per aset berbeda | `.rbxl`/`.rbxm`; tidak menjamin skala stud (target kelinci ~4, jamur ~2, papan 12×7) |
 
-## Audio — sudah diunduh ke `assets/audio/`
+## Audio — catatan riset lokal
+
+Paket mentah Cozy Sound Sampler dan Simulator UI Kit LITE disimpan di luar Git. Berkas Lily juga dikecualikan sampai hak redistribusinya jelas. Build Rojo tidak memerlukan ketiganya.
 ### Cozy Sound Sampler (Free) — Badgertainment
 - Sumber: `D:\cozy-sound-sampler-free-full.zip` → diekstrak ke `assets/audio/CozySoundSamplerFree/`.
 - Isi: 50 SFX OGG (+ WAV 24-bit), 5 music loop OGG, `LICENSE.txt`, `README.txt`, `sounds.csv`, `tracks.csv`.

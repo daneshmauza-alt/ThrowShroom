@@ -84,6 +84,34 @@ function Store:Load(profile, deadline)
 	return true
 end
 
+-- Bad saved data will not fix itself, so these are not retried.
+local PERMANENT_LOAD_ERRORS = {
+	InvalidRecord = true,
+	UnknownLegacySchema = true,
+	UnsupportedSchema = true,
+	InvalidSchema = true,
+	InvalidCollection = true,
+	InvalidSession = true,
+}
+function Store:LoadOnJoin(profile, publishRetry)
+	local runtime, config = self.runtime, self.config
+	local deadline = runtime.clock() + config.LeaseSeconds + config.LoadRetrySeconds
+	while not profile.closing and runtime.clock() < deadline do
+		local ok, err = self:Load(profile, math.min(deadline, runtime.clock() + config.OperationSeconds))
+		if ok or PERMANENT_LOAD_ERRORS[err] or profile.closing then
+			return ok, err
+		end
+		if runtime.clock() + config.LoadRetrySeconds >= deadline then
+			return false, err
+		end
+		profile.state = "Retrying"
+		publishRetry()
+		runtime.wait(config.LoadRetrySeconds)
+	end
+	profile.state = "LoadError"
+	return false, profile.error or "Cancelled"
+end
+
 function Store:CanCollect(profile)
 	return profile ~= nil
 		and profile.data ~= nil

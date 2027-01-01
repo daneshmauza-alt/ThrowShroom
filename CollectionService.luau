@@ -44,7 +44,7 @@ end
 
 -- Wait for the actual operation signal; the timer only bounds shutdown/leave waiting.
 local function waitForOperation(entry, deadline)
-	while entry.profile.busy do
+	while entry.loading or entry.profile.busy do
 		local left = deadline - os.clock()
 		if left <= 0 then
 			return false
@@ -97,6 +97,7 @@ local function join(player)
 		return
 	end
 	local entry = {
+		loading = true,
 		profile = store:Open(player.UserId, sessionId .. ":" .. HttpService:GenerateGUID(false)),
 		finished = Instance.new("BindableEvent"),
 		nextSave = os.clock() + Config.AutosaveSeconds + math.random() * 10,
@@ -104,10 +105,13 @@ local function join(player)
 	entries[player] = entry
 	publish(player, entry.profile)
 	task.spawn(function()
-		local ok, err = store:Load(entry.profile, os.clock() + Config.OperationSeconds)
+		local ok, err = store:LoadOnJoin(entry.profile, function()
+			publish(player, entry.profile)
+		end)
+		entry.loading = false
 		publish(player, entry.profile)
 		entry.finished:Fire()
-		if not ok then
+		if not ok and not entry.profile.closing then
 			warn("[CollectionData] load " .. entry.profile.key .. ": " .. tostring(err))
 		end
 		if entry.profile.closing or player.Parent ~= Players or shuttingDown then
@@ -126,7 +130,10 @@ function Service:Collect(player, target)
 	if shuttingDown or not entry or not store:Collect(entry.profile, target) then
 		return false
 	end
-	publish(player, entry.profile)
+	local published, err = pcall(publish, player, entry.profile)
+	if not published then
+		warn("[CollectionData] display update: " .. tostring(err))
+	end
 	return true
 end
 
@@ -155,7 +162,7 @@ function Service:Start()
 					publish(player, profile)
 				end
 				if
-					not profile.busy
+					not entry.loading and not profile.busy
 					and (
 						profile.state == "Closed"
 						or (profile.closing and (not profile.data or os.time() >= (profile.expires or 0)))

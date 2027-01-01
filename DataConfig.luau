@@ -5,6 +5,7 @@ return {
 	LeaseSeconds = 240,
 	Attempts = 4,
 	RetrySeconds = 1,
+	LoadRetrySeconds = 15,
 	OperationSeconds = 20,
 	ShutdownSeconds = 25,
 }

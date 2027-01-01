@@ -105,11 +105,13 @@ assert(project.tree.Workspace["$properties"].StreamingTargetRadius >= 256, "Stre
 assert(project.tree.ReplicatedStorage.ProfileStore == nil, "Profiles must not replicate")
 local ui = serde.decode("json", fs.readFile("CollectionUI.model.json"))
 assert(ui.Properties.ResetOnSpawn == false and ui.Properties.ScreenInsets == "CoreUISafeInsets")
+local collectionLayout = require("./CollectionLayout")
 local window = ui.Children[3]
 for _, viewport in { { 320, 568 }, { 568, 320 }, { 768, 1024 }, { 1280, 720 } } do
 	local width, height = math.min(viewport[1] * 0.92, 480), math.min(viewport[2] * 0.78, 420)
 	assert(width < viewport[1] and height < viewport[2])
-	assert(width - 32 > 0 and height - 136 > 0, "Collection card must fit inside window")
+	local _, top, listHeight = collectionLayout(height)
+	assert(listHeight >= 46 and top >= 68 and top + listHeight <= height - 59.99, "A full species row must fit above the footer")
 end
 assert(window.Children[3].ClassName == "UIStroke")
 local collectionClient = fs.readFile("Collection.client.luau")

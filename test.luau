@@ -29,6 +29,7 @@ for _, path in
 		"CollectionService.luau",
 		"DataConfig.luau",
 		"Collection.client.luau",
+		"CollectionLayout.luau",
 		"AnimalConfig.luau",
 		"AnimalWorld.luau",
 		"AnimalMotion.client.luau",
@@ -41,3 +42,4 @@ end
 require("./animals.test")
 require("./persistence.test")
 require("./integration.test")
+require("./throw-recovery.test")

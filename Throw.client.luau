@@ -95,7 +95,9 @@ RunService.RenderStepped:Connect(function()
 			or "Bawa Briar ke lantai kayu AREA LEMPAR terdekat."
 	end
 	if not dataReady then
-		hint = "Collection data belum siap. Buka Koleksi untuk status; coba masuk ulang jika gagal."
+		hint = if player:GetAttribute("CollectionState") == "Retrying"
+			then "Menunggu data. Server akan mencoba lagi otomatis."
+			else "Data belum siap. Buka Koleksi untuk melihat status."
 	end
 	local count = player:GetAttribute("KelinciBriar") or 0
 	status.Text = string.format(

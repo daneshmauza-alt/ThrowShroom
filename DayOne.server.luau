@@ -129,38 +129,56 @@ remote.OnServerEvent:Connect(function(player, action, aim)
 	local targetAtRelease = world:Capture(finish.X, finish.Z, rules.rabbitRadius)
 	charging[player], busy[player] = nil, true
 	player:SetAttribute("Briar", 0)
-	local seed = oval(workspace, "Spore Briar", start, V(0.85, 0.65, 0.85), cap)
-	effect("Throw", seed)
-	Debris:AddItem(seed, 2)
-	for step = 1, 14 do
-		local t = step / 14
-		seed.Position = start:Lerp(finish, t) + V(0, 22 * t * (1 - t), 0)
-		task.wait(0.04)
+	local seed
+	local hit = false
+	-- pcall: an error mid-throw must never leave this player stuck as busy.
+	local ok, err = pcall(function()
+		seed = oval(workspace, "Spore Briar", start, V(0.85, 0.65, 0.85), cap)
+		effect("Throw", seed)
+		Debris:AddItem(seed, 2)
+		for step = 1, 14 do
+			local t = step / 14
+			seed.Position = start:Lerp(finish, t) + V(0, 22 * t * (1 - t), 0)
+			task.wait(0.04)
+		end
+		seed:Destroy()
+		if player.Parent ~= Players then
+			return
+		end
+		hit = targetAtRelease ~= nil and collection:Collect(player, targetAtRelease)
+		if hit then
+			local targetPosition = V(targetAtRelease.x, targetAtRelease.y, targetAtRelease.z)
+			task.delay(rules.respawnTime, function()
+				world:Respawn(targetAtRelease)
+			end)
+			local animal = world:Claim(targetAtRelease)
+			Debris:AddItem(animal, rules.respawnTime)
+			effect("Burst", targetPosition + V(0, 1.6, 0))
+			effect("Mutate", animal, targetPosition)
+			effect("Collect", V(targetPosition.X, 1.95, targetPosition.Z))
+		else
+			player:SetAttribute("Briar", 1)
+		end
+	end)
+	busy[player] = nil
+	if not ok then
+		warn("[Throw] " .. tostring(err))
+		if seed then
+			seed:Destroy()
+		end
+		if not hit and player.Parent == Players then
+			player:SetAttribute("Briar", 1)
+		end
 	end
-	seed:Destroy()
 	if player.Parent ~= Players then
 		return
 	end
-	local hit = targetAtRelease ~= nil and collection:Collect(player, targetAtRelease)
-	if hit then
-		local targetPosition = V(targetAtRelease.x, targetAtRelease.y, targetAtRelease.z)
-		local animal = world:Claim(targetAtRelease)
-		Debris:AddItem(animal, rules.respawnTime)
-		task.delay(rules.respawnTime, function()
-			world:Respawn(targetAtRelease)
-		end)
-		effect("Burst", targetPosition + V(0, 1.6, 0))
-		effect("Mutate", animal, targetPosition)
-		effect("Collect", V(targetPosition.X, 1.95, targetPosition.Z))
-	else
-		player:SetAttribute("Briar", 1)
-	end
-	busy[player] = nil
 	remote:FireClient(
 		player,
 		hit and targetAtRelease.species .. " masuk koleksi! Menunggu simpan otomatis."
 			or (
-				collection:CanCollect(player) and "Meleset. Jamur kembali ke tas."
+				not ok and "Lemparan gagal. Jamur kembali ke tas."
+				or collection:CanCollect(player) and "Meleset. Jamur kembali ke tas."
 				or "Data belum aman. Koleksi dihentikan; coba masuk ulang."
 			)
 	)
