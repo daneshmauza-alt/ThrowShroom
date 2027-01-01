@@ -92,6 +92,24 @@ function SporeVFX.Throw(projectile)
 		RotSpeed = NumberRange.new(-90, 90),
 	})
 	trail:Emit(6)
+
+	-- Comet tail behind the spore.
+	local top, bottom = Instance.new("Attachment"), Instance.new("Attachment")
+	top.Position, bottom.Position = V(0, 0.45, 0), V(0, -0.45, 0)
+	top.Parent, bottom.Parent = projectile, projectile
+	local tail = Instance.new("Trail")
+	tail.Attachment0, tail.Attachment1 = top, bottom
+	tail.Lifetime = 0.35
+	tail.LightEmission = 0.8
+	tail.FaceCamera = true
+	tail.Color = ColorSequence.new({
+		ColorSequenceKeypoint.new(0, C.sporeYellow),
+		ColorSequenceKeypoint.new(0.5, C.sporeGreen),
+		ColorSequenceKeypoint.new(1, C.pink),
+	})
+	tail.Transparency = NumberSequence.new(0, 1)
+	tail.WidthScale = NumberSequence.new(1, 0)
+	tail.Parent = projectile
 	return trail
 end
 
@@ -292,6 +310,69 @@ function SporeVFX.Collect(position)
 	leaves:Emit(50)
 	Debris:AddItem(holder, 1.8)
 	return holder
+end
+
+-- These are rare enough to deserve a gold light pillar.
+local RARE = {
+	MiniDragon = true, SpiritDeer = true, MoonRabbit = true, ForestGuardian = true,
+	MushroomDragon = true, CrystalFox = true, GoldenStag = true, AncientSproutBeast = true,
+}
+
+local function prop(parent, name, shape, size, position, color, material)
+	local part = anchor(parent, name, position, size)
+	part.Shape, part.Color = shape, color
+	part.Material = material or Enum.Material.SmoothPlastic
+	part.Transparency = 0
+	return part
+end
+
+local function tween(part, seconds, style, goal, delay)
+	TweenService:Create(
+		part,
+		TweenInfo.new(seconds, style, Enum.EasingDirection.Out, 0, false, delay or 0),
+		goal
+	):Play()
+end
+
+-- Giant mushroom bursts from the ground and hides the swap, then fades away.
+function SporeVFX.Erupt(position, species)
+	local model = Instance.new("Model")
+	model.Name = "Jamur Raksasa"
+	model:SetAttribute("Center", position)
+	model:SetAttribute("Rare", RARE[species] == true)
+	local ground = V(position.X, 1.9, position.Z)
+
+	local stem = prop(model, "Batang", Enum.PartType.Ball, V(0.2, 0.2, 0.2), ground, C.cream)
+	local cap = prop(model, "Tudung", Enum.PartType.Ball, V(0.2, 0.2, 0.2), ground, C.cap)
+	local wave = prop(model, "Gelombang", Enum.PartType.Cylinder, V(0.2, 1, 1), ground, C.sporeYellow, Enum.Material.Neon)
+	wave.Orientation = V(0, 0, 90)
+	wave.Transparency = 0.25
+	model.Parent = workspace
+
+	local Back, Quad = Enum.EasingStyle.Back, Enum.EasingStyle.Quad
+	tween(stem, 0.22, Back, { Size = V(2.8, 5.5, 2.8), Position = ground + V(0, 2, 0) })
+	tween(cap, 0.28, Back, { Size = V(8, 4.2, 8), Position = ground + V(0, 5, 0) })
+	tween(wave, 0.5, Quad, { Size = V(0.1, 18, 18), Transparency = 1 })
+	tween(stem, 0.3, Quad, { Transparency = 1 }, 0.5)
+	tween(cap, 0.3, Quad, { Transparency = 1, Size = V(11, 2, 11) }, 0.5)
+
+	for i = 1, 10 do
+		local angle = (i - 1) / 10 * TAU
+		local dir = V(math.cos(angle), 0, math.sin(angle))
+		local leaf = prop(model, "Daun", Enum.PartType.Ball, V(1.1, 0.2, 0.6), ground + dir, i % 2 == 0 and C.sporeGreen or C.pink)
+		tween(leaf, 0.8, Quad, { Position = ground + dir * 7 + V(0, 3 + i % 3, 0), Transparency = 1, Orientation = V(180, i * 36, 90) })
+	end
+
+	if RARE[species] then
+		local pillar = prop(model, "Pilar", Enum.PartType.Cylinder, V(60, 0.5, 0.5), ground + V(0, 30, 0), C.ring, Enum.Material.Neon)
+		pillar.Orientation = V(0, 0, 90)
+		pillar.Transparency = 0.3
+		tween(pillar, 0.25, Back, { Size = V(60, 4, 4) })
+		tween(pillar, 0.6, Quad, { Size = V(60, 0.2, 0.2), Transparency = 1 }, 0.7)
+	end
+
+	Debris:AddItem(model, 1.6)
+	return model
 end
 
 return SporeVFX

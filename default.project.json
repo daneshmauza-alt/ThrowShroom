@@ -33,7 +33,8 @@
       "StarterPlayerScripts": {
         "LemparBriar": { "$path": "Throw.client.luau" },
         "CollectionController": { "$path": "Collection.client.luau" },
-        "AnimalMotion": { "$path": "AnimalMotion.client.luau" }
+        "AnimalMotion": { "$path": "AnimalMotion.client.luau" },
+        "EruptCamera": { "$path": "EruptCamera.client.luau" }
       }
     }
   }

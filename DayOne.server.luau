@@ -154,6 +154,7 @@ remote.OnServerEvent:Connect(function(player, action, aim)
 			local animal = world:Claim(targetAtRelease)
 			Debris:AddItem(animal, rules.respawnTime)
 			effect("Burst", targetPosition + V(0, 1.6, 0))
+			effect("Erupt", targetPosition, targetAtRelease.species)
 			effect("Mutate", animal, targetPosition)
 			effect("Collect", V(targetPosition.X, 1.95, targetPosition.Z))
 		else
