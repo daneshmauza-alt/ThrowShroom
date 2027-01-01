@@ -5,6 +5,18 @@
 The existing root-level Luau files and `default.project.json` remain authoritative.
 No framework, package dependency, alternate gameplay implementation, or unsafe asset import was added.
 
+## Voxel Canyon map
+
+Rojo loads `VoxelCanyon.model.json` into `Workspace.World`. To regenerate it from the source Blender scene, run this from the repository root with Blender 4.3 or newer:
+
+```sh
+blender -b --factory-startup --disable-autoexec VoxelCanyon_Realms.blend --python-exit-code 1 --python scripts/import_voxel_canyon.py
+```
+
+The source `.blend` is a separate input. The generated map keeps the 14 regions, courtyard, lagoon, props and sign text. It uses anchored Parts, simplified terrain and decorative blocks, and Roblox text for signs. Blender lighting and cameras stay in the source scene. The older Day 4 map files are historical inputs.
+
+The new map provides the starter pad and spawn. The five additional habitats in `AnimalConfig.luau` sit along the canyon floor. `lune run test.luau` checks ground coverage for all pads, gardens and animal spawn points.
+
 ## Runtime ownership
 
 - `DayOne.server.luau`: existing world, server-timed charge, pad checks, projectile,

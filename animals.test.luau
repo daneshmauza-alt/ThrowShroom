@@ -47,7 +47,7 @@ assert(Config.SaveKey("Rabbit") == "BriarRabbit", "Legacy Rabbit key must remain
 assert(Config.SaveKey("GoldenStag") == "GoldenStag", "Other species use canonical keys")
 assert(Config.SaveKey("NotAnAnimal") == nil, "Unknown species cannot grant")
 assert(#Config.Stations == 6 and Config.MaxActiveAnimals == 30, "Origin plus five habitats, capped at 30")
-local expectedPads = { { 44, -145 }, { -44, -345 }, { 44, -545 }, { -44, -745 }, { 44, -945 } }
+local expectedPads = { { 10, -118 }, { -10, -406 }, { 10, -694 }, { -10, -982 }, { 10, -1270 } }
 local spawned = #Config.Stations * #Config.SpawnOffsets
 assert(
 	spawned == 30 and spawned <= Config.MaxActiveAnimals,
@@ -69,10 +69,10 @@ for index, pad in expectedPads do
 	end
 end
 assert(Config.Stations[1].Pad[3] == 2 and Config.Stations[1].Meadow[3] == -16, "Origin starter must remain")
-assert(Config.OnPad(Config.Stations[2], 44, 1.3, -145), "Pad center must be usable")
-assert(not Config.OnPad(Config.Stations[2], 51, 1.3, -145), "Outside pad cannot throw")
-local nearest = Config.NearestPad(43, 1.3, -144)
+assert(Config.OnPad(Config.Stations[2], 10, 1.3, -118), "Pad center must be usable")
+assert(not Config.OnPad(Config.Stations[2], 17, 1.3, -118), "Outside pad cannot throw")
+local nearest = Config.NearestPad(11, 1.3, -117)
 assert(nearest.Name == "Habitat1", "Nearest pad must select per player position")
-local garden = Config.NearestGarden(-45, 1.5, -338)
+local garden = Config.NearestGarden(-17, 1.5, -399)
 assert(garden.Name == "Habitat2", "Nearest garden must select per player position")
 print("Animal config tests passed: 30 species, canonical keys, six stations, cap, reach and nearest selection")

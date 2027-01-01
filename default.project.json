@@ -8,8 +8,8 @@
         "StreamingMinRadius": 128,
         "StreamingTargetRadius": 256
       },
-      "World": { "$path": "World.model.json" },
-      "Kebun": { "$className": "Part", "$properties": { "Anchored": true, "Size": [7, 1, 5], "CFrame": [-6, 1.5, 10, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Material": "Ground", "Color": [0.38, 0.28, 0.19] } },
+      "World": { "$path": "VoxelCanyon.model.json" },
+      "Kebun": { "$className": "Part", "$properties": { "Anchored": true, "Size": [7, 1, 5], "CFrame": [-7, 1.5, 9, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Material": "Ground", "Color": [0.38, 0.28, 0.19] } },
       "Meadow": { "$className": "Part", "$properties": { "Anchored": true, "Shape": "Ball", "Size": [21, 1.5, 21], "CFrame": [0, 1, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.57, 0.73, 0.36], "Material": "Grass" } }
     },
     "ReplicatedStorage": {
