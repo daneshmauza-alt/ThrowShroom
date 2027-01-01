@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "module": "../scripts/animal_rig.py",
+  "entry_point": "rig_animal(meshes, family) -> armature Object",
+  "blender_version_tested": "4.5.18 LTS",
+  "coordinates": {
+    "blender_up": "+Z",
+    "animal_front": "-Y",
+    "export_up": "Y",
+    "export_forward": "-Z"
+  },
+  "mesh_contract": {
+    "required_custom_property": "bone",
+    "one_bone_per_mesh": true,
+    "weighting": "rigid: every vertex weight 1.0 in vertex group matching bone name",
+    "bone_tags": ["Body", "Head", "Tail", "LegFL", "LegFR", "LegBL", "LegBR", "WingL", "WingR"],
+    "bones_are_derived_from_actual_world_mesh_bounds": true
+  },
+  "families": {
+    "bird": {"recommended_locomotion": "Walk", "optional_bones": ["WingL", "WingR"]},
+    "dragon": {"recommended_locomotion": "Walk", "optional_bones": ["WingL", "WingR"]},
+    "hopper": {"recommended_locomotion": "Hop", "required_bones": ["LegBL", "LegBR"]},
+    "quadruped": {"recommended_locomotion": "Walk", "optional_bones": ["Tail"]}
+  },
+  "fps": 24,
+  "actions": {
+    "Idle": {"start": 1, "end": 48, "loop": true, "recommended_families": ["bird", "dragon", "hopper", "quadruped"]},
+    "Walk": {"start": 1, "end": 21, "loop": true, "recommended_families": ["bird", "dragon", "quadruped"]},
+    "Hop": {"start": 1, "end": 20, "loop": true, "recommended_families": ["hopper"]},
+    "Happy": {"start": 1, "end": 23, "loop": false, "recommended_families": ["bird", "dragon", "hopper", "quadruped"]},
+    "Hit": {"start": 1, "end": 14, "loop": false, "recommended_families": ["bird", "dragon", "hopper", "quadruped"]},
+    "BriarTransformation": {"start": 1, "end": 49, "loop": false, "recommended_families": ["bird", "dragon", "hopper", "quadruped"]},
+    "CollectionCelebration": {"start": 1, "end": 39, "loop": false, "recommended_families": ["bird", "dragon", "hopper", "quadruped"]}
+  },
+  "fbx_settings": {
+    "operator": "bpy.ops.export_scene.fbx",
+    "use_selection": true,
+    "object_types": ["ARMATURE", "MESH"],
+    "axis_forward": "-Z",
+    "axis_up": "Y",
+    "apply_unit_scale": true,
+    "apply_scale_options": "FBX_SCALE_NONE",
+    "use_armature_deform_only": true,
+    "add_leaf_bones": false,
+    "armature_nodetype": "NULL",
+    "bake_anim": true,
+    "bake_anim_use_all_actions": false,
+    "bake_anim_use_nla_strips": false,
+    "bake_anim_use_all_bones": true,
+    "bake_anim_force_startend_keying": true,
+    "bake_anim_step": 1.0,
+    "bake_anim_simplify_factor": 0.0
+  },
+  "filename_convention": "exports/<animal>/<animal>_<Action>.fbx",
+  "source_blend_convention": "source/<animal>.blend",
+  "multi_rig_note": "When multiple rigs share a .blend, action names may be rig-suffixed; read arm_obj['Clips'] JSON to map logical clip to Blender Action name."
+}

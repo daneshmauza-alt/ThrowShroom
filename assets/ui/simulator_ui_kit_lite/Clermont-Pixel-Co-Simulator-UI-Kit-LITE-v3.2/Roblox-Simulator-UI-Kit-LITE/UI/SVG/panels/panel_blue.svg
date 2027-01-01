@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs><linearGradient id="lg1767" gradientUnits="userSpaceOnUse" x1="10.00" y1="10.00" x2="10.00" y2="494.00"><stop offset="0" stop-color="#7eb8ff" stop-opacity="1"/><stop offset="0.5" stop-color="#2F8CFF" stop-opacity="1"/><stop offset="1" stop-color="#2773d1" stop-opacity="1"/></linearGradient><linearGradient id="lg1768" gradientUnits="userSpaceOnUse" x1="0.00" y1="30.00" x2="0.00" y2="474.00"><stop offset="0" stop-color="#ecf5ff" stop-opacity="1"/><stop offset="1" stop-color="#e2efff" stop-opacity="1"/></linearGradient><clipPath id="cp1769"><rect x="30.00" y="30.00" width="452.00" height="444.00" rx="30.00"/></clipPath></defs>
+<rect x="10.00" y="16.00" width="492.00" height="484.00" rx="46.00" fill="#1B1030" stroke="#1B1030" stroke-width="16.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="10.00" y="10.00" width="492.00" height="484.00" rx="46.00" fill="#1B1030" stroke="#1B1030" stroke-width="16.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="10.00" y="16.00" width="492.00" height="484.00" rx="46.00" fill="#1c5499"/>
+<rect x="10.00" y="10.00" width="492.00" height="484.00" rx="46.00" fill="url(#lg1767)"/>
+<rect x="14.00" y="14.00" width="484.00" height="476.00" rx="42.00" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="4"/>
+<rect x="30.00" y="30.00" width="452.00" height="444.00" rx="30.00" fill="url(#lg1768)" stroke="#1f5ba6" stroke-width="5"/>
+<rect clip-path="url(#cp1769)" x="30" y="30" width="452" height="14" fill="#2162b2" opacity="0.25"/>
+</svg>

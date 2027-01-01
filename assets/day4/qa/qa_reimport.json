@@ -1,0 +1,313 @@
+{
+  "blender": "4.5.18 LTS",
+  "files": [
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_BriarTransformation.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_birdRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_CollectionCelebration.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_birdRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_Happy.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_birdRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_Hit.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_birdRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_Hop.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_birdRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_Idle.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_birdRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_Walk.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_birdRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_BriarTransformation.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 9,
+      "actions": [
+        "Animal_dragonRig|Scene"
+      ],
+      "fcurves": 99,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_CollectionCelebration.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 9,
+      "actions": [
+        "Animal_dragonRig|Scene"
+      ],
+      "fcurves": 99,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_Happy.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 9,
+      "actions": [
+        "Animal_dragonRig|Scene"
+      ],
+      "fcurves": 99,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_Hit.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 9,
+      "actions": [
+        "Animal_dragonRig|Scene"
+      ],
+      "fcurves": 99,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_Hop.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 9,
+      "actions": [
+        "Animal_dragonRig|Scene"
+      ],
+      "fcurves": 99,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_Idle.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 9,
+      "actions": [
+        "Animal_dragonRig|Scene"
+      ],
+      "fcurves": 99,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_Walk.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 9,
+      "actions": [
+        "Animal_dragonRig|Scene"
+      ],
+      "fcurves": 99,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_BriarTransformation.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_hopperRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_CollectionCelebration.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_hopperRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_Happy.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_hopperRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_Hit.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_hopperRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_Hop.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_hopperRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_Idle.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_hopperRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_Walk.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_hopperRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_BriarTransformation.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_quadrupedRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_CollectionCelebration.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_quadrupedRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_Happy.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_quadrupedRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_Hit.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_quadrupedRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_Hop.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_quadrupedRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_Idle.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_quadrupedRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    },
+    {
+      "file": "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_Walk.fbx",
+      "ok": true,
+      "armatures": 1,
+      "meshes": 7,
+      "actions": [
+        "Animal_quadrupedRig|Scene"
+      ],
+      "fcurves": 79,
+      "motion": true
+    }
+  ]
+}

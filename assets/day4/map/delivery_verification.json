@@ -1,0 +1,142 @@
+{
+  "status": "PASS",
+  "blender_version": "4.5.18 LTS",
+  "render_performed": false,
+  "deliverables": {
+    "master": "assets/day4/PadangTunas_Master.blend",
+    "world": "assets/day4/World.model.json",
+    "world_compatibility_copy": "World.model.json",
+    "exports": "assets/day4/exports/map",
+    "previews": "assets/day4/previews/map"
+  },
+  "expected_minimum_counts": {
+    "trees": 8,
+    "bushes": 8,
+    "flowers": 12,
+    "mushrooms": 6,
+    "rocks": 5,
+    "fences": 4,
+    "platforms": 4,
+    "bridges": 5,
+    "arches": 6,
+    "signs": 6,
+    "gardens": 3,
+    "houses": 3,
+    "terrain": 6
+  },
+  "blend_counts": {
+    "trees": 8,
+    "bushes": 8,
+    "flowers": 12,
+    "mushrooms": 6,
+    "rocks": 5,
+    "fences": 4,
+    "platforms": 4,
+    "bridges": 5,
+    "arches": 6,
+    "signs": 6,
+    "gardens": 3,
+    "houses": 3,
+    "terrain": 6
+  },
+  "fbx_counts": {
+    "trees": 8,
+    "bushes": 8,
+    "flowers": 12,
+    "mushrooms": 6,
+    "rocks": 5,
+    "fences": 4,
+    "platforms": 4,
+    "bridges": 5,
+    "arches": 6,
+    "signs": 6,
+    "gardens": 3,
+    "houses": 3,
+    "terrain": 6
+  },
+  "blend_total": 76,
+  "fbx_total": 76,
+  "counts_pass": true,
+  "manifest_entries": 76,
+  "manifest_paths_exist": true,
+  "master_reopen": {
+    "mesh_objects": 959,
+    "vertices": 46332,
+    "polygons": 52159,
+    "triangles": 88828,
+    "boundary_edges": 0,
+    "path": "assets/day4/PadangTunas_Master.blend",
+    "reopened": true,
+    "bytes": 45313564,
+    "collection_instances": 110,
+    "missing_instance_collections": [],
+    "external_libraries": 0,
+    "render_engine": "CYCLES",
+    "render_device": "CPU"
+  },
+  "representative_fbx_imports": [
+    {
+      "mesh_objects": 5,
+      "vertices": 296,
+      "polygons": 311,
+      "triangles": 572,
+      "boundary_edges": 0,
+      "name": "tree_01",
+      "path": "assets/day4/exports/map/trees/tree_01.fbx",
+      "bytes": 39868,
+      "manifest_triangles": 572,
+      "triangle_count_matches_manifest": true,
+      "pass": true
+    },
+    {
+      "mesh_objects": 21,
+      "vertices": 1596,
+      "polygons": 1758,
+      "triangles": 3108,
+      "boundary_edges": 0,
+      "name": "flower_02",
+      "path": "assets/day4/exports/map/flowers/flower_02.fbx",
+      "bytes": 142892,
+      "manifest_triangles": 3108,
+      "triangle_count_matches_manifest": true,
+      "pass": true
+    },
+    {
+      "mesh_objects": 14,
+      "vertices": 392,
+      "polygons": 428,
+      "triangles": 728,
+      "boundary_edges": 0,
+      "name": "house_01",
+      "path": "assets/day4/exports/map/houses/house_01.fbx",
+      "bytes": 72876,
+      "manifest_triangles": 728,
+      "triangle_count_matches_manifest": true,
+      "pass": true
+    }
+  ],
+  "rojo_world": {
+    "canonical_path": "assets/day4/World.model.json",
+    "compatibility_path": "World.model.json",
+    "compatibility_copy_identical": true,
+    "class_counts": {
+      "Model": 111,
+      "Folder": 18,
+      "Part": 297,
+      "SpawnLocation": 1
+    },
+    "mesh_part_count": 0,
+    "roblox_geometry": "editable primitive stand-ins; no generated Blender meshes or MeshId references"
+  },
+  "preview_bytes": {
+    "topdown.png": 1171448,
+    "isometric.png": 1291936,
+    "village.png": 781016
+  },
+  "limits": [
+    "Roblox Rojo map uses primitive stand-ins, not generated Blender geometry.",
+    "FBX verification covers tree_01, flower_02 and house_01; all 76 FBX files were counted and manifest paths checked.",
+    "No Studio playtest, live collision test, upload or publish performed.",
+    "No additional render performed during delivery verification."
+  ]
+}

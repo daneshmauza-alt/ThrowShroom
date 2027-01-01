@@ -1,0 +1,2054 @@
+[
+  {
+    "name": "tree_01",
+    "triangles": 572,
+    "vertices": 296,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.880000114440918,
+        -3.5999999046325684,
+        0.0
+      ],
+      [
+        4.920000076293945,
+        3.5999999046325684,
+        14.050000190734863
+      ]
+    ],
+    "size_blender": [
+      9.800000190734863,
+      7.199999809265137,
+      14.050000190734863
+    ],
+    "category": "trees",
+    "biome": "Desa",
+    "blend": "assets/day4/map/trees/tree_01.blend",
+    "fbx": "assets/day4/exports/map/trees/tree_01.fbx"
+  },
+  {
+    "name": "tree_02",
+    "triangles": 620,
+    "vertices": 324,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -5.599999904632568,
+        -3.4000000953674316,
+        -0.021417494863271713
+      ],
+      [
+        5.300000190734863,
+        3.4000000953674316,
+        17.200000762939453
+      ]
+    ],
+    "size_blender": [
+      10.900000095367432,
+      6.800000190734863,
+      17.221418257802725
+    ],
+    "category": "trees",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/trees/tree_02.blend",
+    "fbx": "assets/day4/exports/map/trees/tree_02.fbx"
+  },
+  {
+    "name": "tree_03",
+    "triangles": 308,
+    "vertices": 164,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.739047050476074,
+        -3.5999996662139893,
+        0.0
+      ],
+      [
+        4.767300605773926,
+        3.5999996662139893,
+        16.510000228881836
+      ]
+    ],
+    "size_blender": [
+      9.50634765625,
+      7.1999993324279785,
+      16.510000228881836
+    ],
+    "category": "trees",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/trees/tree_03.blend",
+    "fbx": "assets/day4/exports/map/trees/tree_03.fbx"
+  },
+  {
+    "name": "tree_04",
+    "triangles": 164,
+    "vertices": 92,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.234673500061035,
+        -4.04067850112915,
+        0.0
+      ],
+      [
+        4.234673500061035,
+        4.300000190734863,
+        11.760000228881836
+      ]
+    ],
+    "size_blender": [
+      8.46934700012207,
+      8.340678691864014,
+      11.760000228881836
+    ],
+    "category": "trees",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/trees/tree_04.blend",
+    "fbx": "assets/day4/exports/map/trees/tree_04.fbx"
+  },
+  {
+    "name": "tree_05",
+    "triangles": 572,
+    "vertices": 296,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.880000114440918,
+        -3.5999999046325684,
+        0.0
+      ],
+      [
+        4.920000076293945,
+        3.5999999046325684,
+        14.050000190734863
+      ]
+    ],
+    "size_blender": [
+      9.800000190734863,
+      7.199999809265137,
+      14.050000190734863
+    ],
+    "category": "trees",
+    "biome": "Coral Rise",
+    "blend": "assets/day4/map/trees/tree_05.blend",
+    "fbx": "assets/day4/exports/map/trees/tree_05.fbx"
+  },
+  {
+    "name": "tree_06",
+    "triangles": 620,
+    "vertices": 324,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -5.599999904632568,
+        -3.4000000953674316,
+        -0.021417494863271713
+      ],
+      [
+        5.300000190734863,
+        3.4000000953674316,
+        17.200000762939453
+      ]
+    ],
+    "size_blender": [
+      10.900000095367432,
+      6.800000190734863,
+      17.221418257802725
+    ],
+    "category": "trees",
+    "biome": "Mooncap Vale",
+    "blend": "assets/day4/map/trees/tree_06.blend",
+    "fbx": "assets/day4/exports/map/trees/tree_06.fbx"
+  },
+  {
+    "name": "tree_07",
+    "triangles": 572,
+    "vertices": 296,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.880000114440918,
+        -3.5999999046325684,
+        0.0
+      ],
+      [
+        4.920000076293945,
+        3.5999999046325684,
+        16.510000228881836
+      ]
+    ],
+    "size_blender": [
+      9.800000190734863,
+      7.199999809265137,
+      16.510000228881836
+    ],
+    "category": "trees",
+    "biome": "Desa",
+    "blend": "assets/day4/map/trees/tree_07.blend",
+    "fbx": "assets/day4/exports/map/trees/tree_07.fbx"
+  },
+  {
+    "name": "tree_08",
+    "triangles": 164,
+    "vertices": 92,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.234673500061035,
+        -4.04067850112915,
+        0.0
+      ],
+      [
+        4.234673500061035,
+        4.300000190734863,
+        11.760000228881836
+      ]
+    ],
+    "size_blender": [
+      8.46934700012207,
+      8.340678691864014,
+      11.760000228881836
+    ],
+    "category": "trees",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/trees/tree_08.blend",
+    "fbx": "assets/day4/exports/map/trees/tree_08.fbx"
+  },
+  {
+    "name": "bush_01",
+    "triangles": 524,
+    "vertices": 270,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.6269326210021973,
+        -2.52693247795105,
+        -0.19999992847442627
+      ],
+      [
+        2.6269326210021973,
+        2.3028924465179443,
+        2.9000000953674316
+      ]
+    ],
+    "size_blender": [
+      5.2538652420043945,
+      4.829824924468994,
+      3.100000023841858
+    ],
+    "category": "bushes",
+    "biome": "Desa",
+    "blend": "assets/day4/map/bushes/bush_01.blend",
+    "fbx": "assets/day4/exports/map/bushes/bush_01.fbx"
+  },
+  {
+    "name": "bush_02",
+    "triangles": 542,
+    "vertices": 285,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.3898234367370605,
+        -2.4587433338165283,
+        -0.19999992847442627
+      ],
+      [
+        2.558743476867676,
+        2.4587433338165283,
+        2.9000000953674316
+      ]
+    ],
+    "size_blender": [
+      4.948566913604736,
+      4.917486667633057,
+      3.100000023841858
+    ],
+    "category": "bushes",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/bushes/bush_02.blend",
+    "fbx": "assets/day4/exports/map/bushes/bush_02.fbx"
+  },
+  {
+    "name": "bush_03",
+    "triangles": 524,
+    "vertices": 270,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.4484288692474365,
+        -2.1243889331817627,
+        -0.19999992847442627
+      ],
+      [
+        2.4484288692474365,
+        2.348428964614868,
+        2.9000000953674316
+      ]
+    ],
+    "size_blender": [
+      4.896857738494873,
+      4.472817897796631,
+      3.100000023841858
+    ],
+    "category": "bushes",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/bushes/bush_03.blend",
+    "fbx": "assets/day4/exports/map/bushes/bush_03.fbx"
+  },
+  {
+    "name": "bush_04",
+    "triangles": 542,
+    "vertices": 285,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.3818752765655518,
+        -2.2818751335144043,
+        -0.19999992847442627
+      ],
+      [
+        2.3818752765655518,
+        2.200835943222046,
+        2.9000000953674316
+      ]
+    ],
+    "size_blender": [
+      4.7637505531311035,
+      4.48271107673645,
+      3.100000023841858
+    ],
+    "category": "bushes",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/bushes/bush_04.blend",
+    "fbx": "assets/day4/exports/map/bushes/bush_04.fbx"
+  },
+  {
+    "name": "bush_05",
+    "triangles": 524,
+    "vertices": 270,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.341874361038208,
+        -2.410794258117676,
+        -0.19999992847442627
+      ],
+      [
+        2.5107944011688232,
+        2.410794258117676,
+        2.9000000953674316
+      ]
+    ],
+    "size_blender": [
+      4.852668762207031,
+      4.821588516235352,
+      3.100000023841858
+    ],
+    "category": "bushes",
+    "biome": "Coral Rise",
+    "blend": "assets/day4/map/bushes/bush_05.blend",
+    "fbx": "assets/day4/exports/map/bushes/bush_05.fbx"
+  },
+  {
+    "name": "bush_06",
+    "triangles": 542,
+    "vertices": 285,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.5996949672698975,
+        -2.2756547927856445,
+        -0.19999992847442627
+      ],
+      [
+        2.5996949672698975,
+        2.49969482421875,
+        2.9000000953674316
+      ]
+    ],
+    "size_blender": [
+      5.199389934539795,
+      4.7753496170043945,
+      3.100000023841858
+    ],
+    "category": "bushes",
+    "biome": "Mooncap Vale",
+    "blend": "assets/day4/map/bushes/bush_06.blend",
+    "fbx": "assets/day4/exports/map/bushes/bush_06.fbx"
+  },
+  {
+    "name": "bush_07",
+    "triangles": 524,
+    "vertices": 270,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.6446704864501953,
+        -2.544670581817627,
+        -0.19999992847442627
+      ],
+      [
+        2.47575044631958,
+        2.544670581817627,
+        2.9000000953674316
+      ]
+    ],
+    "size_blender": [
+      5.120420932769775,
+      5.089341163635254,
+      3.100000023841858
+    ],
+    "category": "bushes",
+    "biome": "Desa",
+    "blend": "assets/day4/map/bushes/bush_07.blend",
+    "fbx": "assets/day4/exports/map/bushes/bush_07.fbx"
+  },
+  {
+    "name": "bush_08",
+    "triangles": 542,
+    "vertices": 285,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.6437454223632812,
+        -2.543745517730713,
+        -0.19999992847442627
+      ],
+      [
+        2.6437454223632812,
+        2.3197054862976074,
+        2.9000000953674316
+      ]
+    ],
+    "size_blender": [
+      5.2874908447265625,
+      4.86345100402832,
+      3.100000023841858
+    ],
+    "category": "bushes",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/bushes/bush_08.blend",
+    "fbx": "assets/day4/exports/map/bushes/bush_08.fbx"
+  },
+  {
+    "name": "flower_01",
+    "triangles": 296,
+    "vertices": 176,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -0.9101572036743164,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        0.9350372552871704,
+        0.6283509135246277,
+        1.9500000476837158
+      ]
+    ],
+    "size_blender": [
+      1.8451944589614868,
+      1.2475020289421082,
+      1.9500000476837158
+    ],
+    "category": "flowers",
+    "biome": "Desa",
+    "blend": "assets/day4/map/flowers/flower_01.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_01.fbx"
+  },
+  {
+    "name": "flower_02",
+    "triangles": 444,
+    "vertices": 264,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -1.2351572513580322,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        1.2600373029708862,
+        0.6283509135246277,
+        1.9500000476837158
+      ]
+    ],
+    "size_blender": [
+      2.4951945543289185,
+      1.2475020289421082,
+      1.9500000476837158
+    ],
+    "category": "flowers",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/flowers/flower_02.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_02.fbx"
+  },
+  {
+    "name": "flower_03",
+    "triangles": 148,
+    "vertices": 88,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -0.5851572155952454,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        0.6100373268127441,
+        0.6283509135246277,
+        1.590000033378601
+      ]
+    ],
+    "size_blender": [
+      1.1951945424079895,
+      1.2475020289421082,
+      1.590000033378601
+    ],
+    "category": "flowers",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/flowers/flower_03.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_03.fbx"
+  },
+  {
+    "name": "flower_04",
+    "triangles": 296,
+    "vertices": 176,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -0.9101572036743164,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        0.9350372552871704,
+        0.6283509135246277,
+        1.9500000476837158
+      ]
+    ],
+    "size_blender": [
+      1.8451944589614868,
+      1.2475020289421082,
+      1.9500000476837158
+    ],
+    "category": "flowers",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/flowers/flower_04.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_04.fbx"
+  },
+  {
+    "name": "flower_05",
+    "triangles": 444,
+    "vertices": 264,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -1.2351572513580322,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        1.2600373029708862,
+        0.6283509135246277,
+        1.9500000476837158
+      ]
+    ],
+    "size_blender": [
+      2.4951945543289185,
+      1.2475020289421082,
+      1.9500000476837158
+    ],
+    "category": "flowers",
+    "biome": "Coral Rise",
+    "blend": "assets/day4/map/flowers/flower_05.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_05.fbx"
+  },
+  {
+    "name": "flower_06",
+    "triangles": 148,
+    "vertices": 88,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -0.5851572155952454,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        0.6100373268127441,
+        0.6283509135246277,
+        1.590000033378601
+      ]
+    ],
+    "size_blender": [
+      1.1951945424079895,
+      1.2475020289421082,
+      1.590000033378601
+    ],
+    "category": "flowers",
+    "biome": "Mooncap Vale",
+    "blend": "assets/day4/map/flowers/flower_06.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_06.fbx"
+  },
+  {
+    "name": "flower_07",
+    "triangles": 296,
+    "vertices": 176,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -0.9101572036743164,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        0.9350372552871704,
+        0.6283509135246277,
+        1.9500000476837158
+      ]
+    ],
+    "size_blender": [
+      1.8451944589614868,
+      1.2475020289421082,
+      1.9500000476837158
+    ],
+    "category": "flowers",
+    "biome": "Desa",
+    "blend": "assets/day4/map/flowers/flower_07.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_07.fbx"
+  },
+  {
+    "name": "flower_08",
+    "triangles": 444,
+    "vertices": 264,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -1.2351572513580322,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        1.2600373029708862,
+        0.6283509135246277,
+        1.9500000476837158
+      ]
+    ],
+    "size_blender": [
+      2.4951945543289185,
+      1.2475020289421082,
+      1.9500000476837158
+    ],
+    "category": "flowers",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/flowers/flower_08.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_08.fbx"
+  },
+  {
+    "name": "flower_09",
+    "triangles": 148,
+    "vertices": 88,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -0.5851572155952454,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        0.6100373268127441,
+        0.6283509135246277,
+        1.590000033378601
+      ]
+    ],
+    "size_blender": [
+      1.1951945424079895,
+      1.2475020289421082,
+      1.590000033378601
+    ],
+    "category": "flowers",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/flowers/flower_09.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_09.fbx"
+  },
+  {
+    "name": "flower_10",
+    "triangles": 296,
+    "vertices": 176,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -0.9101572036743164,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        0.9350372552871704,
+        0.6283509135246277,
+        1.9500000476837158
+      ]
+    ],
+    "size_blender": [
+      1.8451944589614868,
+      1.2475020289421082,
+      1.9500000476837158
+    ],
+    "category": "flowers",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/flowers/flower_10.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_10.fbx"
+  },
+  {
+    "name": "flower_11",
+    "triangles": 444,
+    "vertices": 264,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -1.2351572513580322,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        1.2600373029708862,
+        0.6283509135246277,
+        1.9500000476837158
+      ]
+    ],
+    "size_blender": [
+      2.4951945543289185,
+      1.2475020289421082,
+      1.9500000476837158
+    ],
+    "category": "flowers",
+    "biome": "Coral Rise",
+    "blend": "assets/day4/map/flowers/flower_11.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_11.fbx"
+  },
+  {
+    "name": "flower_12",
+    "triangles": 148,
+    "vertices": 88,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -0.5851572155952454,
+        -0.6191511154174805,
+        0.0
+      ],
+      [
+        0.6100373268127441,
+        0.6283509135246277,
+        1.590000033378601
+      ]
+    ],
+    "size_blender": [
+      1.1951945424079895,
+      1.2475020289421082,
+      1.590000033378601
+    ],
+    "category": "flowers",
+    "biome": "Mooncap Vale",
+    "blend": "assets/day4/map/flowers/flower_12.blend",
+    "fbx": "assets/day4/exports/map/flowers/flower_12.fbx"
+  },
+  {
+    "name": "mushroom_01",
+    "triangles": 304,
+    "vertices": 172,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -1.6366076469421387,
+        -0.8937007188796997,
+        0.0
+      ],
+      [
+        1.6366078853607178,
+        1.4010562896728516,
+        2.7799999713897705
+      ]
+    ],
+    "size_blender": [
+      3.2732155323028564,
+      2.2947570085525513,
+      2.7799999713897705
+    ],
+    "category": "mushrooms",
+    "biome": "Desa",
+    "blend": "assets/day4/map/mushrooms/mushroom_01.blend",
+    "fbx": "assets/day4/exports/map/mushrooms/mushroom_01.fbx"
+  },
+  {
+    "name": "mushroom_02",
+    "triangles": 456,
+    "vertices": 258,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.3366076946258545,
+        -0.8937007188796997,
+        0.0
+      ],
+      [
+        2.3366079330444336,
+        1.4010562896728516,
+        2.7799999713897705
+      ]
+    ],
+    "size_blender": [
+      4.673215627670288,
+      2.2947570085525513,
+      2.7799999713897705
+    ],
+    "category": "mushrooms",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/mushrooms/mushroom_02.blend",
+    "fbx": "assets/day4/exports/map/mushrooms/mushroom_02.fbx"
+  },
+  {
+    "name": "mushroom_03",
+    "triangles": 152,
+    "vertices": 86,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -0.9366077184677124,
+        -0.8937007188796997,
+        0.0
+      ],
+      [
+        0.936607837677002,
+        0.9510563611984253,
+        2.0799999237060547
+      ]
+    ],
+    "size_blender": [
+      1.8732155561447144,
+      1.844757080078125,
+      2.0799999237060547
+    ],
+    "category": "mushrooms",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/mushrooms/mushroom_03.blend",
+    "fbx": "assets/day4/exports/map/mushrooms/mushroom_03.fbx"
+  },
+  {
+    "name": "mushroom_04",
+    "triangles": 304,
+    "vertices": 172,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -1.6366076469421387,
+        -0.8937007188796997,
+        0.0
+      ],
+      [
+        1.6366078853607178,
+        1.4010562896728516,
+        2.7799999713897705
+      ]
+    ],
+    "size_blender": [
+      3.2732155323028564,
+      2.2947570085525513,
+      2.7799999713897705
+    ],
+    "category": "mushrooms",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/mushrooms/mushroom_04.blend",
+    "fbx": "assets/day4/exports/map/mushrooms/mushroom_04.fbx"
+  },
+  {
+    "name": "mushroom_05",
+    "triangles": 456,
+    "vertices": 258,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.3366076946258545,
+        -0.8937007188796997,
+        0.0
+      ],
+      [
+        2.3366079330444336,
+        1.4010562896728516,
+        2.7799999713897705
+      ]
+    ],
+    "size_blender": [
+      4.673215627670288,
+      2.2947570085525513,
+      2.7799999713897705
+    ],
+    "category": "mushrooms",
+    "biome": "Coral Rise",
+    "blend": "assets/day4/map/mushrooms/mushroom_05.blend",
+    "fbx": "assets/day4/exports/map/mushrooms/mushroom_05.fbx"
+  },
+  {
+    "name": "mushroom_06",
+    "triangles": 152,
+    "vertices": 86,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -0.9366077184677124,
+        -0.8937007188796997,
+        0.0
+      ],
+      [
+        0.936607837677002,
+        0.9510563611984253,
+        2.0799999237060547
+      ]
+    ],
+    "size_blender": [
+      1.8732155561447144,
+      1.844757080078125,
+      2.0799999237060547
+    ],
+    "category": "mushrooms",
+    "biome": "Mooncap Vale",
+    "blend": "assets/day4/map/mushrooms/mushroom_06.blend",
+    "fbx": "assets/day4/exports/map/mushrooms/mushroom_06.fbx"
+  },
+  {
+    "name": "rock_01",
+    "triangles": 240,
+    "vertices": 126,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.720752239227295,
+        -1.8998339176177979,
+        -0.606651782989502
+      ],
+      [
+        2.847372531890869,
+        2.3998255729675293,
+        3.106651782989502
+      ]
+    ],
+    "size_blender": [
+      5.568124771118164,
+      4.299659490585327,
+      3.713303565979004
+    ],
+    "category": "rocks",
+    "biome": "Desa",
+    "blend": "assets/day4/map/rocks/rock_01.blend",
+    "fbx": "assets/day4/exports/map/rocks/rock_01.fbx"
+  },
+  {
+    "name": "rock_02",
+    "triangles": 320,
+    "vertices": 168,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.8364036083221436,
+        -2.128617286682129,
+        -0.8363982439041138
+      ],
+      [
+        4.56597900390625,
+        2.5880513191223145,
+        3.836398124694824
+      ]
+    ],
+    "size_blender": [
+      7.4023826122283936,
+      4.716668605804443,
+      4.672796368598938
+    ],
+    "category": "rocks",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/rocks/rock_02.blend",
+    "fbx": "assets/day4/exports/map/rocks/rock_02.fbx"
+  },
+  {
+    "name": "rock_03",
+    "triangles": 160,
+    "vertices": 84,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.6472527980804443,
+        -2.0537095069885254,
+        -0.20000004768371582
+      ],
+      [
+        1.2472529411315918,
+        2.0537095069885254,
+        2.200000047683716
+      ]
+    ],
+    "size_blender": [
+      3.894505739212036,
+      4.107419013977051,
+      2.4000000953674316
+    ],
+    "category": "rocks",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/rocks/rock_03.blend",
+    "fbx": "assets/day4/exports/map/rocks/rock_03.fbx"
+  },
+  {
+    "name": "rock_04",
+    "triangles": 240,
+    "vertices": 126,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.180286169052124,
+        -1.6857972145080566,
+        -0.606651782989502
+      ],
+      [
+        2.3471970558166504,
+        2.310640335083008,
+        3.106651782989502
+      ]
+    ],
+    "size_blender": [
+      4.527483224868774,
+      3.9964375495910645,
+      3.713303565979004
+    ],
+    "category": "rocks",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/rocks/rock_04.blend",
+    "fbx": "assets/day4/exports/map/rocks/rock_04.fbx"
+  },
+  {
+    "name": "rock_05",
+    "triangles": 320,
+    "vertices": 168,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.547513961791992,
+        -2.203164577484131,
+        -0.8363982439041138
+      ],
+      [
+        4.010883331298828,
+        2.6026666164398193,
+        3.836398124694824
+      ]
+    ],
+    "size_blender": [
+      6.55839729309082,
+      4.80583119392395,
+      4.672796368598938
+    ],
+    "category": "rocks",
+    "biome": "Coral Rise",
+    "blend": "assets/day4/map/rocks/rock_05.blend",
+    "fbx": "assets/day4/exports/map/rocks/rock_05.fbx"
+  },
+  {
+    "name": "fence_01",
+    "triangles": 238,
+    "vertices": 135,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.380000114440918,
+        -0.3799999952316284,
+        0.0
+      ],
+      [
+        4.380000114440918,
+        0.3799999952316284,
+        3.6700000762939453
+      ]
+    ],
+    "size_blender": [
+      8.760000228881836,
+      0.7599999904632568,
+      3.6700000762939453
+    ],
+    "category": "fences",
+    "biome": "Desa",
+    "blend": "assets/day4/map/fences/fence_01.blend",
+    "fbx": "assets/day4/exports/map/fences/fence_01.fbx"
+  },
+  {
+    "name": "fence_02",
+    "triangles": 238,
+    "vertices": 135,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -3.880000114440918,
+        -0.3799999952316284,
+        0.0
+      ],
+      [
+        3.880000114440918,
+        0.3799999952316284,
+        3.6700000762939453
+      ]
+    ],
+    "size_blender": [
+      7.760000228881836,
+      0.7599999904632568,
+      3.6700000762939453
+    ],
+    "category": "fences",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/fences/fence_02.blend",
+    "fbx": "assets/day4/exports/map/fences/fence_02.fbx"
+  },
+  {
+    "name": "fence_03",
+    "triangles": 238,
+    "vertices": 135,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.380000114440918,
+        -0.3799999952316284,
+        0.0
+      ],
+      [
+        4.380000114440918,
+        0.3799999952316284,
+        3.6700000762939453
+      ]
+    ],
+    "size_blender": [
+      8.760000228881836,
+      0.7599999904632568,
+      3.6700000762939453
+    ],
+    "category": "fences",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/fences/fence_03.blend",
+    "fbx": "assets/day4/exports/map/fences/fence_03.fbx"
+  },
+  {
+    "name": "fence_04",
+    "triangles": 238,
+    "vertices": 135,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -3.880000114440918,
+        -0.3799999952316284,
+        0.0
+      ],
+      [
+        3.880000114440918,
+        0.3799999952316284,
+        3.6700000762939453
+      ]
+    ],
+    "size_blender": [
+      7.760000228881836,
+      0.7599999904632568,
+      3.6700000762939453
+    ],
+    "category": "fences",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/fences/fence_04.blend",
+    "fbx": "assets/day4/exports/map/fences/fence_04.fbx"
+  },
+  {
+    "name": "platform_01",
+    "triangles": 572,
+    "vertices": 312,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -5.0,
+        -3.5,
+        0.0
+      ],
+      [
+        5.0,
+        3.5,
+        2.140000104904175
+      ]
+    ],
+    "size_blender": [
+      10.0,
+      7.0,
+      2.140000104904175
+    ],
+    "category": "platforms",
+    "biome": "Desa",
+    "blend": "assets/day4/map/platforms/platform_01.blend",
+    "fbx": "assets/day4/exports/map/platforms/platform_01.fbx"
+  },
+  {
+    "name": "platform_02",
+    "triangles": 484,
+    "vertices": 264,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.0,
+        -3.4700000286102295,
+        0.0
+      ],
+      [
+        4.0,
+        3.4700000286102295,
+        1.1800000667572021
+      ]
+    ],
+    "size_blender": [
+      8.0,
+      6.940000057220459,
+      1.1800000667572021
+    ],
+    "category": "platforms",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/platforms/platform_02.blend",
+    "fbx": "assets/day4/exports/map/platforms/platform_02.fbx"
+  },
+  {
+    "name": "platform_03",
+    "triangles": 572,
+    "vertices": 312,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -5.0,
+        -3.5,
+        0.0
+      ],
+      [
+        5.0,
+        3.5,
+        2.140000104904175
+      ]
+    ],
+    "size_blender": [
+      10.0,
+      7.0,
+      2.140000104904175
+    ],
+    "category": "platforms",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/platforms/platform_03.blend",
+    "fbx": "assets/day4/exports/map/platforms/platform_03.fbx"
+  },
+  {
+    "name": "platform_04",
+    "triangles": 484,
+    "vertices": 264,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.0,
+        -3.4700000286102295,
+        0.0
+      ],
+      [
+        4.0,
+        3.4700000286102295,
+        1.1800000667572021
+      ]
+    ],
+    "size_blender": [
+      8.0,
+      6.940000057220459,
+      1.1800000667572021
+    ],
+    "category": "platforms",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/platforms/platform_04.blend",
+    "fbx": "assets/day4/exports/map/platforms/platform_04.fbx"
+  },
+  {
+    "name": "bridge_01",
+    "triangles": 836,
+    "vertices": 456,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -3.25,
+        -7.5,
+        0.3999999761581421
+      ],
+      [
+        3.25,
+        7.5,
+        2.8000001907348633
+      ]
+    ],
+    "size_blender": [
+      6.5,
+      15.0,
+      2.400000214576721
+    ],
+    "category": "bridges",
+    "biome": "Desa",
+    "blend": "assets/day4/map/bridges/bridge_01.blend",
+    "fbx": "assets/day4/exports/map/bridges/bridge_01.fbx"
+  },
+  {
+    "name": "bridge_02",
+    "triangles": 836,
+    "vertices": 456,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -3.25,
+        -6.5,
+        0.3999999761581421
+      ],
+      [
+        3.25,
+        6.5,
+        2.8000001907348633
+      ]
+    ],
+    "size_blender": [
+      6.5,
+      13.0,
+      2.400000214576721
+    ],
+    "category": "bridges",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/bridges/bridge_02.blend",
+    "fbx": "assets/day4/exports/map/bridges/bridge_02.fbx"
+  },
+  {
+    "name": "bridge_03",
+    "triangles": 836,
+    "vertices": 456,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -3.25,
+        -7.5,
+        0.3999999761581421
+      ],
+      [
+        3.25,
+        7.5,
+        2.8000001907348633
+      ]
+    ],
+    "size_blender": [
+      6.5,
+      15.0,
+      2.400000214576721
+    ],
+    "category": "bridges",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/bridges/bridge_03.blend",
+    "fbx": "assets/day4/exports/map/bridges/bridge_03.fbx"
+  },
+  {
+    "name": "bridge_04",
+    "triangles": 836,
+    "vertices": 456,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -3.25,
+        -6.5,
+        0.3999999761581421
+      ],
+      [
+        3.25,
+        6.5,
+        2.8000001907348633
+      ]
+    ],
+    "size_blender": [
+      6.5,
+      13.0,
+      2.400000214576721
+    ],
+    "category": "bridges",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/bridges/bridge_04.blend",
+    "fbx": "assets/day4/exports/map/bridges/bridge_04.fbx"
+  },
+  {
+    "name": "bridge_05",
+    "triangles": 836,
+    "vertices": 456,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -3.25,
+        -7.5,
+        0.3999999761581421
+      ],
+      [
+        3.25,
+        7.5,
+        2.8000001907348633
+      ]
+    ],
+    "size_blender": [
+      6.5,
+      15.0,
+      2.400000214576721
+    ],
+    "category": "bridges",
+    "biome": "Coral Rise",
+    "blend": "assets/day4/map/bridges/bridge_05.blend",
+    "fbx": "assets/day4/exports/map/bridges/bridge_05.fbx"
+  },
+  {
+    "name": "arch_01",
+    "triangles": 276,
+    "vertices": 152,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -8.199999809265137,
+        -0.75,
+        0.0
+      ],
+      [
+        8.199999809265137,
+        0.75,
+        7.700000286102295
+      ]
+    ],
+    "size_blender": [
+      16.399999618530273,
+      1.5,
+      7.700000286102295
+    ],
+    "category": "arches",
+    "biome": "Desa",
+    "blend": "assets/day4/map/arches/arch_01.blend",
+    "fbx": "assets/day4/exports/map/arches/arch_01.fbx"
+  },
+  {
+    "name": "arch_02",
+    "triangles": 780,
+    "vertices": 410,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.199999809265137,
+        -1.100000023841858,
+        0.0
+      ],
+      [
+        10.199999809265137,
+        0.75,
+        7.700000286102295
+      ]
+    ],
+    "size_blender": [
+      20.399999618530273,
+      1.850000023841858,
+      7.700000286102295
+    ],
+    "category": "arches",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/arches/arch_02.blend",
+    "fbx": "assets/day4/exports/map/arches/arch_02.fbx"
+  },
+  {
+    "name": "arch_03",
+    "triangles": 276,
+    "vertices": 152,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.199999809265137,
+        -0.75,
+        0.0
+      ],
+      [
+        10.199999809265137,
+        0.75,
+        7.700000286102295
+      ]
+    ],
+    "size_blender": [
+      20.399999618530273,
+      1.5,
+      7.700000286102295
+    ],
+    "category": "arches",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/arches/arch_03.blend",
+    "fbx": "assets/day4/exports/map/arches/arch_03.fbx"
+  },
+  {
+    "name": "arch_04",
+    "triangles": 780,
+    "vertices": 410,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.199999809265137,
+        -1.100000023841858,
+        0.0
+      ],
+      [
+        10.199999809265137,
+        0.75,
+        7.700000286102295
+      ]
+    ],
+    "size_blender": [
+      20.399999618530273,
+      1.850000023841858,
+      7.700000286102295
+    ],
+    "category": "arches",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/arches/arch_04.blend",
+    "fbx": "assets/day4/exports/map/arches/arch_04.fbx"
+  },
+  {
+    "name": "arch_05",
+    "triangles": 276,
+    "vertices": 152,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.199999809265137,
+        -0.75,
+        0.0
+      ],
+      [
+        10.199999809265137,
+        0.75,
+        7.700000286102295
+      ]
+    ],
+    "size_blender": [
+      20.399999618530273,
+      1.5,
+      7.700000286102295
+    ],
+    "category": "arches",
+    "biome": "Coral Rise",
+    "blend": "assets/day4/map/arches/arch_05.blend",
+    "fbx": "assets/day4/exports/map/arches/arch_05.fbx"
+  },
+  {
+    "name": "arch_06",
+    "triangles": 780,
+    "vertices": 410,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.199999809265137,
+        -1.100000023841858,
+        0.0
+      ],
+      [
+        10.199999809265137,
+        0.75,
+        7.700000286102295
+      ]
+    ],
+    "size_blender": [
+      20.399999618530273,
+      1.850000023841858,
+      7.700000286102295
+    ],
+    "category": "arches",
+    "biome": "Mooncap Vale",
+    "blend": "assets/day4/map/arches/arch_06.blend",
+    "fbx": "assets/day4/exports/map/arches/arch_06.fbx"
+  },
+  {
+    "name": "sign_01",
+    "triangles": 144,
+    "vertices": 82,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.799999952316284,
+        -0.9599999785423279,
+        0.0
+      ],
+      [
+        2.799999952316284,
+        0.3799999952316284,
+        4.150000095367432
+      ]
+    ],
+    "size_blender": [
+      5.599999904632568,
+      1.3399999737739563,
+      4.150000095367432
+    ],
+    "category": "signs",
+    "biome": "Desa",
+    "blend": "assets/day4/map/signs/sign_01.blend",
+    "fbx": "assets/day4/exports/map/signs/sign_01.fbx"
+  },
+  {
+    "name": "sign_02",
+    "triangles": 144,
+    "vertices": 82,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.799999952316284,
+        -0.9599999785423279,
+        0.0
+      ],
+      [
+        2.799999952316284,
+        0.3799999952316284,
+        4.150000095367432
+      ]
+    ],
+    "size_blender": [
+      5.599999904632568,
+      1.3399999737739563,
+      4.150000095367432
+    ],
+    "category": "signs",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/signs/sign_02.blend",
+    "fbx": "assets/day4/exports/map/signs/sign_02.fbx"
+  },
+  {
+    "name": "sign_03",
+    "triangles": 144,
+    "vertices": 82,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.799999952316284,
+        -0.9599999785423279,
+        0.0
+      ],
+      [
+        2.799999952316284,
+        0.3799999952316284,
+        4.150000095367432
+      ]
+    ],
+    "size_blender": [
+      5.599999904632568,
+      1.3399999737739563,
+      4.150000095367432
+    ],
+    "category": "signs",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/signs/sign_03.blend",
+    "fbx": "assets/day4/exports/map/signs/sign_03.fbx"
+  },
+  {
+    "name": "sign_04",
+    "triangles": 144,
+    "vertices": 82,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.799999952316284,
+        -0.9599999785423279,
+        0.0
+      ],
+      [
+        2.799999952316284,
+        0.3799999952316284,
+        4.150000095367432
+      ]
+    ],
+    "size_blender": [
+      5.599999904632568,
+      1.3399999737739563,
+      4.150000095367432
+    ],
+    "category": "signs",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/signs/sign_04.blend",
+    "fbx": "assets/day4/exports/map/signs/sign_04.fbx"
+  },
+  {
+    "name": "sign_05",
+    "triangles": 144,
+    "vertices": 82,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.799999952316284,
+        -0.9599999785423279,
+        0.0
+      ],
+      [
+        2.799999952316284,
+        0.3799999952316284,
+        4.150000095367432
+      ]
+    ],
+    "size_blender": [
+      5.599999904632568,
+      1.3399999737739563,
+      4.150000095367432
+    ],
+    "category": "signs",
+    "biome": "Coral Rise",
+    "blend": "assets/day4/map/signs/sign_05.blend",
+    "fbx": "assets/day4/exports/map/signs/sign_05.fbx"
+  },
+  {
+    "name": "sign_06",
+    "triangles": 144,
+    "vertices": 82,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -2.799999952316284,
+        -0.9599999785423279,
+        0.0
+      ],
+      [
+        2.799999952316284,
+        0.3799999952316284,
+        4.150000095367432
+      ]
+    ],
+    "size_blender": [
+      5.599999904632568,
+      1.3399999737739563,
+      4.150000095367432
+    ],
+    "category": "signs",
+    "biome": "Mooncap Vale",
+    "blend": "assets/day4/map/signs/sign_06.blend",
+    "fbx": "assets/day4/exports/map/signs/sign_06.fbx"
+  },
+  {
+    "name": "garden_01",
+    "triangles": 2572,
+    "vertices": 1344,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -4.775000095367432,
+        -3.2749998569488525,
+        0.0
+      ],
+      [
+        4.775000095367432,
+        3.2749998569488525,
+        1.5
+      ]
+    ],
+    "size_blender": [
+      9.550000190734863,
+      6.549999713897705,
+      1.5
+    ],
+    "category": "gardens",
+    "biome": "Desa",
+    "blend": "assets/day4/map/gardens/garden_01.blend",
+    "fbx": "assets/day4/exports/map/gardens/garden_01.fbx"
+  },
+  {
+    "name": "garden_02",
+    "triangles": 2572,
+    "vertices": 1344,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -5.275000095367432,
+        -3.2749998569488525,
+        0.0
+      ],
+      [
+        5.275000095367432,
+        3.2749998569488525,
+        1.5
+      ]
+    ],
+    "size_blender": [
+      10.550000190734863,
+      6.549999713897705,
+      1.5
+    ],
+    "category": "gardens",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/gardens/garden_02.blend",
+    "fbx": "assets/day4/exports/map/gardens/garden_02.fbx"
+  },
+  {
+    "name": "garden_03",
+    "triangles": 2572,
+    "vertices": 1344,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -5.775000095367432,
+        -3.2749998569488525,
+        0.0
+      ],
+      [
+        5.775000095367432,
+        3.2749998569488525,
+        1.5
+      ]
+    ],
+    "size_blender": [
+      11.550000190734863,
+      6.549999713897705,
+      1.5
+    ],
+    "category": "gardens",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/gardens/garden_03.blend",
+    "fbx": "assets/day4/exports/map/gardens/garden_03.fbx"
+  },
+  {
+    "name": "house_01",
+    "triangles": 728,
+    "vertices": 392,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -7.458397388458252,
+        -6.0,
+        0.0
+      ],
+      [
+        7.458397388458252,
+        6.0,
+        12.5
+      ]
+    ],
+    "size_blender": [
+      14.916794776916504,
+      12.0,
+      12.5
+    ],
+    "category": "houses",
+    "biome": "Desa",
+    "blend": "assets/day4/map/houses/house_01.blend",
+    "fbx": "assets/day4/exports/map/houses/house_01.fbx"
+  },
+  {
+    "name": "house_02",
+    "triangles": 728,
+    "vertices": 392,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -7.957600116729736,
+        -6.0,
+        0.0
+      ],
+      [
+        7.957600116729736,
+        6.0,
+        12.5
+      ]
+    ],
+    "size_blender": [
+      15.915200233459473,
+      12.0,
+      12.5
+    ],
+    "category": "houses",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/houses/house_02.blend",
+    "fbx": "assets/day4/exports/map/houses/house_02.fbx"
+  },
+  {
+    "name": "house_03",
+    "triangles": 728,
+    "vertices": 392,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -8.456903457641602,
+        -6.0,
+        0.0
+      ],
+      [
+        8.456903457641602,
+        6.0,
+        12.5
+      ]
+    ],
+    "size_blender": [
+      16.913806915283203,
+      12.0,
+      12.5
+    ],
+    "category": "houses",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/houses/house_03.blend",
+    "fbx": "assets/day4/exports/map/houses/house_03.fbx"
+  },
+  {
+    "name": "terrain_01",
+    "triangles": 240,
+    "vertices": 126,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.716135025024414,
+        -6.8876519203186035,
+        -1.2599999904632568
+      ],
+      [
+        12.058134078979492,
+        8.17607593536377,
+        0.9600000381469727
+      ]
+    ],
+    "size_blender": [
+      22.774269104003906,
+      15.063727855682373,
+      2.2200000286102295
+    ],
+    "category": "terrain",
+    "biome": "Desa",
+    "blend": "assets/day4/map/terrain/terrain_01.blend",
+    "fbx": "assets/day4/exports/map/terrain/terrain_01.fbx"
+  },
+  {
+    "name": "terrain_02",
+    "triangles": 240,
+    "vertices": 126,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.716135025024414,
+        -6.8876519203186035,
+        -1.2599999904632568
+      ],
+      [
+        12.058134078979492,
+        8.17607593536377,
+        0.9600000381469727
+      ]
+    ],
+    "size_blender": [
+      22.774269104003906,
+      15.063727855682373,
+      2.2200000286102295
+    ],
+    "category": "terrain",
+    "biome": "Meadow",
+    "blend": "assets/day4/map/terrain/terrain_02.blend",
+    "fbx": "assets/day4/exports/map/terrain/terrain_02.fbx"
+  },
+  {
+    "name": "terrain_03",
+    "triangles": 320,
+    "vertices": 168,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.716135025024414,
+        -6.8876519203186035,
+        -1.2599999904632568
+      ],
+      [
+        12.058134078979492,
+        8.17607593536377,
+        0.9600000381469727
+      ]
+    ],
+    "size_blender": [
+      22.774269104003906,
+      15.063727855682373,
+      2.2200000286102295
+    ],
+    "category": "terrain",
+    "biome": "Briarwood",
+    "blend": "assets/day4/map/terrain/terrain_03.blend",
+    "fbx": "assets/day4/exports/map/terrain/terrain_03.fbx"
+  },
+  {
+    "name": "terrain_04",
+    "triangles": 240,
+    "vertices": 126,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.716135025024414,
+        -6.8876519203186035,
+        -1.2599999904632568
+      ],
+      [
+        12.058134078979492,
+        8.17607593536377,
+        0.9600000381469727
+      ]
+    ],
+    "size_blender": [
+      22.774269104003906,
+      15.063727855682373,
+      2.2200000286102295
+    ],
+    "category": "terrain",
+    "biome": "Amber Fen",
+    "blend": "assets/day4/map/terrain/terrain_04.blend",
+    "fbx": "assets/day4/exports/map/terrain/terrain_04.fbx"
+  },
+  {
+    "name": "terrain_05",
+    "triangles": 320,
+    "vertices": 168,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.716135025024414,
+        -6.8876519203186035,
+        -1.2599999904632568
+      ],
+      [
+        12.058134078979492,
+        8.17607593536377,
+        0.9600000381469727
+      ]
+    ],
+    "size_blender": [
+      22.774269104003906,
+      15.063727855682373,
+      2.2200000286102295
+    ],
+    "category": "terrain",
+    "biome": "Coral Rise",
+    "blend": "assets/day4/map/terrain/terrain_05.blend",
+    "fbx": "assets/day4/exports/map/terrain/terrain_05.fbx"
+  },
+  {
+    "name": "terrain_06",
+    "triangles": 240,
+    "vertices": 126,
+    "boundary_edges": 0,
+    "bounds_blender": [
+      [
+        -10.716135025024414,
+        -6.8876519203186035,
+        -1.2599999904632568
+      ],
+      [
+        12.058134078979492,
+        8.17607593536377,
+        0.9600000381469727
+      ]
+    ],
+    "size_blender": [
+      22.774269104003906,
+      15.063727855682373,
+      2.2200000286102295
+    ],
+    "category": "terrain",
+    "biome": "Mooncap Vale",
+    "blend": "assets/day4/map/terrain/terrain_06.blend",
+    "fbx": "assets/day4/exports/map/terrain/terrain_06.fbx"
+  }
+]

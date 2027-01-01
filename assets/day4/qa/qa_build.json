@@ -1,0 +1,617 @@
+{
+  "blender": "4.5.18 LTS",
+  "families": {
+    "quadruped": {
+      "ok": true,
+      "bones": [
+        "Body",
+        "Head",
+        "LegBL",
+        "LegBR",
+        "LegFL",
+        "LegFR",
+        "Tail"
+      ],
+      "checks": [
+        {
+          "check": "rigid_weights",
+          "ok": true,
+          "detail": "groups=1.0 + armature modifier per mesh"
+        },
+        {
+          "check": "rest_geometry",
+          "ok": true,
+          "detail": "max deviation 1.33e-07"
+        },
+        {
+          "check": "skeleton_fit",
+          "ok": true,
+          "detail": "family quadruped tags ['Body', 'Head', 'LegBL', 'LegBR', 'LegFL', 'LegFR', 'Tail']"
+        },
+        {
+          "check": "actions_present",
+          "ok": true,
+          "detail": "7 actions"
+        },
+        {
+          "check": "action_Idle",
+          "ok": true,
+          "detail": "range 1-48 keys 36"
+        },
+        {
+          "check": "action_Walk",
+          "ok": true,
+          "detail": "range 1-21 keys 100"
+        },
+        {
+          "check": "action_Hop",
+          "ok": true,
+          "detail": "range 1-20 keys 159"
+        },
+        {
+          "check": "action_Happy",
+          "ok": true,
+          "detail": "range 1-23 keys 88"
+        },
+        {
+          "check": "action_Hit",
+          "ok": true,
+          "detail": "range 1-14 keys 64"
+        },
+        {
+          "check": "action_BriarTransformation",
+          "ok": true,
+          "detail": "range 1-49 keys 167"
+        },
+        {
+          "check": "action_CollectionCelebration",
+          "ok": true,
+          "detail": "range 1-39 keys 124"
+        }
+      ],
+      "spec": {
+        "family": "quadruped",
+        "locomotion": "Walk",
+        "actions": {
+          "Idle": {
+            "fps": 24,
+            "start": 1,
+            "end": 48,
+            "frames": 48,
+            "duration_s": 2.0,
+            "loop": true,
+            "feature": false,
+            "recommended": true
+          },
+          "Walk": {
+            "fps": 24,
+            "start": 1,
+            "end": 21,
+            "frames": 21,
+            "duration_s": 0.875,
+            "loop": true,
+            "feature": false,
+            "recommended": true
+          },
+          "Hop": {
+            "fps": 24,
+            "start": 1,
+            "end": 20,
+            "frames": 20,
+            "duration_s": 0.8333,
+            "loop": true,
+            "feature": false,
+            "recommended": false
+          },
+          "Happy": {
+            "fps": 24,
+            "start": 1,
+            "end": 23,
+            "frames": 23,
+            "duration_s": 0.9583,
+            "loop": false,
+            "feature": false,
+            "recommended": true
+          },
+          "Hit": {
+            "fps": 24,
+            "start": 1,
+            "end": 14,
+            "frames": 14,
+            "duration_s": 0.5833,
+            "loop": false,
+            "feature": false,
+            "recommended": true
+          },
+          "BriarTransformation": {
+            "fps": 24,
+            "start": 1,
+            "end": 49,
+            "frames": 49,
+            "duration_s": 2.0417,
+            "loop": false,
+            "feature": true,
+            "recommended": true
+          },
+          "CollectionCelebration": {
+            "fps": 24,
+            "start": 1,
+            "end": 39,
+            "frames": 39,
+            "duration_s": 1.625,
+            "loop": false,
+            "feature": true,
+            "recommended": true
+          }
+        }
+      }
+    },
+    "hopper": {
+      "ok": true,
+      "bones": [
+        "Body",
+        "Head",
+        "LegBL",
+        "LegBR",
+        "LegFL",
+        "LegFR",
+        "Tail"
+      ],
+      "checks": [
+        {
+          "check": "rigid_weights",
+          "ok": true,
+          "detail": "groups=1.0 + armature modifier per mesh"
+        },
+        {
+          "check": "rest_geometry",
+          "ok": true,
+          "detail": "max deviation 1.69e-07"
+        },
+        {
+          "check": "skeleton_fit",
+          "ok": true,
+          "detail": "family hopper tags ['Body', 'Head', 'LegBL', 'LegBR', 'LegFL', 'LegFR', 'Tail']"
+        },
+        {
+          "check": "actions_present",
+          "ok": true,
+          "detail": "7 actions"
+        },
+        {
+          "check": "action_Idle",
+          "ok": true,
+          "detail": "range 1-48 keys 36"
+        },
+        {
+          "check": "action_Walk",
+          "ok": true,
+          "detail": "range 1-21 keys 100"
+        },
+        {
+          "check": "action_Hop",
+          "ok": true,
+          "detail": "range 1-20 keys 159"
+        },
+        {
+          "check": "action_Happy",
+          "ok": true,
+          "detail": "range 1-23 keys 88"
+        },
+        {
+          "check": "action_Hit",
+          "ok": true,
+          "detail": "range 1-14 keys 64"
+        },
+        {
+          "check": "action_BriarTransformation",
+          "ok": true,
+          "detail": "range 1-49 keys 167"
+        },
+        {
+          "check": "action_CollectionCelebration",
+          "ok": true,
+          "detail": "range 1-39 keys 124"
+        }
+      ],
+      "spec": {
+        "family": "hopper",
+        "locomotion": "Hop",
+        "actions": {
+          "Idle": {
+            "fps": 24,
+            "start": 1,
+            "end": 48,
+            "frames": 48,
+            "duration_s": 2.0,
+            "loop": true,
+            "feature": false,
+            "recommended": true
+          },
+          "Walk": {
+            "fps": 24,
+            "start": 1,
+            "end": 21,
+            "frames": 21,
+            "duration_s": 0.875,
+            "loop": true,
+            "feature": false,
+            "recommended": false
+          },
+          "Hop": {
+            "fps": 24,
+            "start": 1,
+            "end": 20,
+            "frames": 20,
+            "duration_s": 0.8333,
+            "loop": true,
+            "feature": false,
+            "recommended": true
+          },
+          "Happy": {
+            "fps": 24,
+            "start": 1,
+            "end": 23,
+            "frames": 23,
+            "duration_s": 0.9583,
+            "loop": false,
+            "feature": false,
+            "recommended": true
+          },
+          "Hit": {
+            "fps": 24,
+            "start": 1,
+            "end": 14,
+            "frames": 14,
+            "duration_s": 0.5833,
+            "loop": false,
+            "feature": false,
+            "recommended": true
+          },
+          "BriarTransformation": {
+            "fps": 24,
+            "start": 1,
+            "end": 49,
+            "frames": 49,
+            "duration_s": 2.0417,
+            "loop": false,
+            "feature": true,
+            "recommended": true
+          },
+          "CollectionCelebration": {
+            "fps": 24,
+            "start": 1,
+            "end": 39,
+            "frames": 39,
+            "duration_s": 1.625,
+            "loop": false,
+            "feature": true,
+            "recommended": true
+          }
+        }
+      }
+    },
+    "bird": {
+      "ok": true,
+      "bones": [
+        "Body",
+        "Head",
+        "LegFL",
+        "LegFR",
+        "Tail",
+        "WingL",
+        "WingR"
+      ],
+      "checks": [
+        {
+          "check": "rigid_weights",
+          "ok": true,
+          "detail": "groups=1.0 + armature modifier per mesh"
+        },
+        {
+          "check": "rest_geometry",
+          "ok": true,
+          "detail": "max deviation 1.69e-07"
+        },
+        {
+          "check": "skeleton_fit",
+          "ok": true,
+          "detail": "family bird tags ['Body', 'Head', 'LegFL', 'LegFR', 'Tail', 'WingL', 'WingR']"
+        },
+        {
+          "check": "actions_present",
+          "ok": true,
+          "detail": "7 actions"
+        },
+        {
+          "check": "action_Idle",
+          "ok": true,
+          "detail": "range 1-48 keys 60"
+        },
+        {
+          "check": "action_Walk",
+          "ok": true,
+          "detail": "range 1-21 keys 76"
+        },
+        {
+          "check": "action_Hop",
+          "ok": true,
+          "detail": "range 1-20 keys 111"
+        },
+        {
+          "check": "action_Happy",
+          "ok": true,
+          "detail": "range 1-23 keys 144"
+        },
+        {
+          "check": "action_Hit",
+          "ok": true,
+          "detail": "range 1-14 keys 88"
+        },
+        {
+          "check": "action_BriarTransformation",
+          "ok": true,
+          "detail": "range 1-49 keys 159"
+        },
+        {
+          "check": "action_CollectionCelebration",
+          "ok": true,
+          "detail": "range 1-39 keys 188"
+        }
+      ],
+      "spec": {
+        "family": "bird",
+        "locomotion": "Walk",
+        "actions": {
+          "Idle": {
+            "fps": 24,
+            "start": 1,
+            "end": 48,
+            "frames": 48,
+            "duration_s": 2.0,
+            "loop": true,
+            "feature": false,
+            "recommended": true
+          },
+          "Walk": {
+            "fps": 24,
+            "start": 1,
+            "end": 21,
+            "frames": 21,
+            "duration_s": 0.875,
+            "loop": true,
+            "feature": false,
+            "recommended": true
+          },
+          "Hop": {
+            "fps": 24,
+            "start": 1,
+            "end": 20,
+            "frames": 20,
+            "duration_s": 0.8333,
+            "loop": true,
+            "feature": false,
+            "recommended": false
+          },
+          "Happy": {
+            "fps": 24,
+            "start": 1,
+            "end": 23,
+            "frames": 23,
+            "duration_s": 0.9583,
+            "loop": false,
+            "feature": false,
+            "recommended": true
+          },
+          "Hit": {
+            "fps": 24,
+            "start": 1,
+            "end": 14,
+            "frames": 14,
+            "duration_s": 0.5833,
+            "loop": false,
+            "feature": false,
+            "recommended": true
+          },
+          "BriarTransformation": {
+            "fps": 24,
+            "start": 1,
+            "end": 49,
+            "frames": 49,
+            "duration_s": 2.0417,
+            "loop": false,
+            "feature": true,
+            "recommended": true
+          },
+          "CollectionCelebration": {
+            "fps": 24,
+            "start": 1,
+            "end": 39,
+            "frames": 39,
+            "duration_s": 1.625,
+            "loop": false,
+            "feature": true,
+            "recommended": true
+          }
+        }
+      }
+    },
+    "dragon": {
+      "ok": true,
+      "bones": [
+        "Body",
+        "Head",
+        "LegBL",
+        "LegBR",
+        "LegFL",
+        "LegFR",
+        "Tail",
+        "WingL",
+        "WingR"
+      ],
+      "checks": [
+        {
+          "check": "rigid_weights",
+          "ok": true,
+          "detail": "groups=1.0 + armature modifier per mesh"
+        },
+        {
+          "check": "rest_geometry",
+          "ok": true,
+          "detail": "max deviation 2.38e-07"
+        },
+        {
+          "check": "skeleton_fit",
+          "ok": true,
+          "detail": "family dragon tags ['Body', 'Head', 'LegBL', 'LegBR', 'LegFL', 'LegFR', 'Tail', 'WingL', 'WingR']"
+        },
+        {
+          "check": "actions_present",
+          "ok": true,
+          "detail": "7 actions"
+        },
+        {
+          "check": "action_Idle",
+          "ok": true,
+          "detail": "range 1-48 keys 60"
+        },
+        {
+          "check": "action_Walk",
+          "ok": true,
+          "detail": "range 1-21 keys 100"
+        },
+        {
+          "check": "action_Hop",
+          "ok": true,
+          "detail": "range 1-20 keys 159"
+        },
+        {
+          "check": "action_Happy",
+          "ok": true,
+          "detail": "range 1-23 keys 144"
+        },
+        {
+          "check": "action_Hit",
+          "ok": true,
+          "detail": "range 1-14 keys 88"
+        },
+        {
+          "check": "action_BriarTransformation",
+          "ok": true,
+          "detail": "range 1-49 keys 199"
+        },
+        {
+          "check": "action_CollectionCelebration",
+          "ok": true,
+          "detail": "range 1-39 keys 188"
+        }
+      ],
+      "spec": {
+        "family": "dragon",
+        "locomotion": "Walk",
+        "actions": {
+          "Idle": {
+            "fps": 24,
+            "start": 1,
+            "end": 48,
+            "frames": 48,
+            "duration_s": 2.0,
+            "loop": true,
+            "feature": false,
+            "recommended": true
+          },
+          "Walk": {
+            "fps": 24,
+            "start": 1,
+            "end": 21,
+            "frames": 21,
+            "duration_s": 0.875,
+            "loop": true,
+            "feature": false,
+            "recommended": true
+          },
+          "Hop": {
+            "fps": 24,
+            "start": 1,
+            "end": 20,
+            "frames": 20,
+            "duration_s": 0.8333,
+            "loop": true,
+            "feature": false,
+            "recommended": false
+          },
+          "Happy": {
+            "fps": 24,
+            "start": 1,
+            "end": 23,
+            "frames": 23,
+            "duration_s": 0.9583,
+            "loop": false,
+            "feature": false,
+            "recommended": true
+          },
+          "Hit": {
+            "fps": 24,
+            "start": 1,
+            "end": 14,
+            "frames": 14,
+            "duration_s": 0.5833,
+            "loop": false,
+            "feature": false,
+            "recommended": true
+          },
+          "BriarTransformation": {
+            "fps": 24,
+            "start": 1,
+            "end": 49,
+            "frames": 49,
+            "duration_s": 2.0417,
+            "loop": false,
+            "feature": true,
+            "recommended": true
+          },
+          "CollectionCelebration": {
+            "fps": 24,
+            "start": 1,
+            "end": 39,
+            "frames": 39,
+            "duration_s": 1.625,
+            "loop": false,
+            "feature": true,
+            "recommended": true
+          }
+        }
+      }
+    }
+  },
+  "exports": [
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_Idle.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_Walk.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_Hop.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_Happy.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_Hit.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_BriarTransformation.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\quadruped\\quadruped_CollectionCelebration.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_Idle.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_Walk.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_Hop.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_Happy.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_Hit.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_BriarTransformation.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\hopper\\hopper_CollectionCelebration.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_Idle.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_Walk.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_Hop.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_Happy.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_Hit.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_BriarTransformation.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\bird\\bird_CollectionCelebration.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_Idle.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_Walk.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_Hop.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_Happy.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_Hit.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_BriarTransformation.fbx",
+    "D:\\RobloxProjects\\ThrowShroom\\assets\\day4\\animations\\qa\\dragon\\dragon_CollectionCelebration.fbx"
+  ]
+}

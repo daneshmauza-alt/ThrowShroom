@@ -1,0 +1,1202 @@
+[
+  {
+    "file": "AncientSproutBeast_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 41,
+    "meshes": 41,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "AncientSproutBeast_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 23,
+    "meshes": 23,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "ArcticFox_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 37,
+    "meshes": 37,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "ArcticFox_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 27,
+    "meshes": 27,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Axolotl_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 42,
+    "meshes": 42,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Axolotl_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 30,
+    "meshes": 30,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Badger_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 37,
+    "meshes": 37,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Badger_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 27,
+    "meshes": 27,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Beaver_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 38,
+    "meshes": 38,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Beaver_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 28,
+    "meshes": 28,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Capybara_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 36,
+    "meshes": 36,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Capybara_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 26,
+    "meshes": 26,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Chick_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 29,
+    "meshes": 29,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Chick_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 19,
+    "meshes": 19,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "CrystalFox_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 41,
+    "meshes": 41,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "CrystalFox_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 31,
+    "meshes": 31,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Deer_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 49,
+    "meshes": 49,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Deer_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 35,
+    "meshes": 35,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Duck_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 29,
+    "meshes": 29,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Duck_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 19,
+    "meshes": 19,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "ForestGuardian_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 49,
+    "meshes": 49,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "ForestGuardian_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 35,
+    "meshes": 35,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Fox_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 37,
+    "meshes": 37,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Fox_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 27,
+    "meshes": 27,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Frog_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 6,
+    "weightedMeshes": 28,
+    "meshes": 28,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Frog_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 6,
+    "weightedMeshes": 16,
+    "meshes": 16,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "GoldenStag_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 50,
+    "meshes": 50,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "GoldenStag_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 36,
+    "meshes": 36,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Hedgehog_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 46,
+    "meshes": 46,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Hedgehog_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 32,
+    "meshes": 32,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Koala_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 38,
+    "meshes": 38,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Koala_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 28,
+    "meshes": 28,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "MiniDragon_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 9,
+    "weightedMeshes": 42,
+    "meshes": 42,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "MiniDragon_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 9,
+    "weightedMeshes": 30,
+    "meshes": 30,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "MoonRabbit_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 33,
+    "meshes": 33,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "MoonRabbit_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 23,
+    "meshes": 23,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Mouse_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 37,
+    "meshes": 37,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Mouse_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 27,
+    "meshes": 27,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "MushroomDragon_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 9,
+    "weightedMeshes": 42,
+    "meshes": 42,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "MushroomDragon_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 9,
+    "weightedMeshes": 30,
+    "meshes": 30,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Otter_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 37,
+    "meshes": 37,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Otter_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 27,
+    "meshes": 27,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Owl_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 36,
+    "meshes": 36,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Owl_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 26,
+    "meshes": 26,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Peacock_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 46,
+    "meshes": 46,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Peacock_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 36,
+    "meshes": 36,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Rabbit_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 31,
+    "meshes": 31,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Rabbit_Wild",
+    "preArmatures": 1,
+    "preActions": 7,
+    "rerigged": false,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 21,
+    "meshes": 21,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Raccoon_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 40,
+    "meshes": 40,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Raccoon_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 30,
+    "meshes": 30,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "RedPanda_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 41,
+    "meshes": 41,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "RedPanda_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 31,
+    "meshes": 31,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "SnowLeopard_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 42,
+    "meshes": 42,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "SnowLeopard_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 32,
+    "meshes": 32,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "SpiritDeer_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 49,
+    "meshes": 49,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "SpiritDeer_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 35,
+    "meshes": 35,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Squirrel_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 37,
+    "meshes": 37,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Squirrel_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 27,
+    "meshes": 27,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Turtle_Briar",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 45,
+    "meshes": 45,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  },
+  {
+    "file": "Turtle_Wild",
+    "preArmatures": 0,
+    "preActions": 0,
+    "rerigged": true,
+    "armatures": 1,
+    "actions": 7,
+    "bones": 7,
+    "weightedMeshes": 31,
+    "meshes": 31,
+    "actionNames": [
+      "BriarTransformation",
+      "CollectionCelebration",
+      "Happy",
+      "Hit",
+      "Hop",
+      "Idle",
+      "Walk"
+    ]
+  }
+]

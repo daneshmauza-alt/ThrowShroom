@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="128" viewBox="0 0 320 128">
+<defs><linearGradient id="lg1749" gradientUnits="userSpaceOnUse" x1="8.00" y1="18.00" x2="8.00" y2="114.00"><stop offset="0" stop-color="#7bb8f0" stop-opacity="1"/><stop offset="0.5" stop-color="#2a8ce6" stop-opacity="1"/><stop offset="1" stop-color="#2273bd" stop-opacity="1"/></linearGradient><clipPath id="cp1750"><rect x="8.00" y="18.00" width="304.00" height="96.00" rx="40.00"/></clipPath><linearGradient id="lg1751" gradientUnits="userSpaceOnUse" x1="8.00" y1="18.00" x2="8.00" y2="66.00"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.75"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/></linearGradient></defs>
+<rect x="8.00" y="22.00" width="304.00" height="96.00" rx="40.00" fill="#1B1030" stroke="#1B1030" stroke-width="12.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="8.00" y="18.00" width="304.00" height="96.00" rx="40.00" fill="#1B1030" stroke="#1B1030" stroke-width="12.00" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="8.00" y="22.00" width="304.00" height="96.00" rx="40.00" fill="#1d609e"/>
+<rect x="8.00" y="18.00" width="304.00" height="96.00" rx="40.00" fill="url(#lg1749)"/>
+<rect clip-path="url(#cp1750)" x="21.44" y="26.64" width="277.12" height="30.72" rx="15.36" fill="url(#lg1751)"/>
+<rect x="13.00" y="23.00" width="294.00" height="86.00" rx="35.00" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3"/>
+</svg>

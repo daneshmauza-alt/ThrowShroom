@@ -1,0 +1,699 @@
+<roblox version="4">
+  <Item class="ReplicatedStorage" referent="0">
+    <Properties>
+      <string name="Name">ReplicatedStorage</string>
+    </Properties>
+    <Item class="RemoteEvent" referent="1">
+      <Properties>
+        <string name="Name">Lempar</string>
+      </Properties>
+    </Item>
+    <Item class="ModuleScript" referent="2">
+      <Properties>
+        <string name="Name">SporeVFX</string>
+        <string name="Source"><![CDATA[-- SporeVFX: server-side particle and prop effects for Throw Shroom.
+-- Swapping SporeVFX.Textures to uploaded PVFX Foundry PNGs (rbxassetid://<id>)
+-- needs no other change. Defaults are Roblox built-in particle textures.
+local Debris = game:GetService("Debris")
+local TweenService = game:GetService("TweenService")
+local V = Vector3.new
+local TAU = math.pi * 2
+
+local SporeVFX = {}
+
+SporeVFX.Textures = {
+	spore = "rbxasset://textures/particles/sparkles_main.dds",
+	puff = "rbxasset://textures/particles/smoke_main.dds",
+	sparkle = "rbxasset://textures/particles/sparkles_main.dds",
+	leaf = "rbxasset://textures/particles/sparkles_main.dds",
+}
+
+local C = {
+	cream = Color3.fromRGB(248, 239, 213),
+	white = Color3.fromRGB(255, 248, 230),
+	sporeGreen = Color3.fromRGB(127, 194, 65),
+	sporeYellow = Color3.fromRGB(255, 224, 102),
+	lightGreen = Color3.fromRGB(196, 230, 140),
+	briar = Color3.fromRGB(95, 152, 66),
+	cap = Color3.fromRGB(209, 105, 62),
+	ginger = Color3.fromRGB(234, 218, 180),
+	ring = Color3.fromRGB(255, 207, 74),
+	pink = Color3.fromRGB(240, 160, 160),
+}
+
+local FADE = NumberSequence.new({
+	NumberSequenceKeypoint.new(0, 0),
+	NumberSequenceKeypoint.new(0.2, 0.1),
+	NumberSequenceKeypoint.new(1, 1),
+})
+
+local function gradient(a, b)
+	return ColorSequence.new({
+		ColorSequenceKeypoint.new(0, a),
+		ColorSequenceKeypoint.new(1, b),
+	})
+end
+
+local function fadeInOut(startTransparency)
+	return NumberSequence.new({
+		NumberSequenceKeypoint.new(0, startTransparency),
+		NumberSequenceKeypoint.new(0.2, 0),
+		NumberSequenceKeypoint.new(1, 1),
+	})
+end
+
+local function anchor(parent, name, position, size)
+	local part = Instance.new("Part")
+	part.Name = name
+	part.Anchored, part.CanCollide, part.CanQuery, part.CanTouch = true, false, false, false
+	part.Transparency = 1
+	part.Size = size or V(1, 1, 1)
+	part.Position = position
+	part.Parent = parent
+	return part
+end
+
+local function emitter(parent, props)
+	local e = Instance.new("ParticleEmitter")
+	e.LightEmission = 0.5
+	for key, value in props do
+		e[key] = value
+	end
+	e.Parent = parent
+	return e
+end
+
+-- Trail on the thrown spore projectile. Call right after creating the projectile part.
+function SporeVFX.Throw(projectile)
+	local trail = emitter(projectile, {
+		Name = "Jejak Spora",
+		Texture = SporeVFX.Textures.spore,
+		Rate = 40,
+		Lifetime = NumberRange.new(0.4),
+		Speed = NumberRange.new(2),
+		SpreadAngle = Vector2.new(20, 20),
+		Drag = 2,
+		Acceleration = V(0, 1.2, 0),
+		Size = NumberSequence.new({
+			NumberSequenceKeypoint.new(0, 0.25),
+			NumberSequenceKeypoint.new(0.35, 0.65),
+			NumberSequenceKeypoint.new(1, 0.1),
+		}),
+		Transparency = fadeInOut(0.1),
+		Color = gradient(C.sporeYellow, C.sporeGreen),
+		Rotation = NumberRange.new(0, 360),
+		RotSpeed = NumberRange.new(-90, 90),
+	})
+	trail:Emit(6)
+	return trail
+end
+
+-- One-shot impact puff at the hit point. ~30 particles, ~0.6 s life.
+function SporeVFX.Burst(position)
+	local holder = anchor(workspace, "Spora Meledak", position, V(0.5, 0.5, 0.5))
+	local burst = emitter(holder, {
+		Name = "Ledakan Spora",
+		Texture = SporeVFX.Textures.spore,
+		Rate = 0,
+		Lifetime = NumberRange.new(0.6),
+		Speed = NumberRange.new(6),
+		SpreadAngle = Vector2.new(180, 180),
+		Drag = 2,
+		Acceleration = V(0, -3, 0),
+		Size = NumberSequence.new({
+			NumberSequenceKeypoint.new(0, 0.35),
+			NumberSequenceKeypoint.new(0.3, 0.9),
+			NumberSequenceKeypoint.new(1, 0.2),
+		}),
+		Transparency = fadeInOut(0),
+		Color = gradient(C.cream, C.lightGreen),
+		Rotation = NumberRange.new(0, 360),
+		RotSpeed = NumberRange.new(-120, 120),
+	})
+	burst:Emit(30)
+	Debris:AddItem(holder, 1.4)
+	return holder
+end
+
+-- Grows the two buds on the mutated animal (pop in 0.3 s) and adds rising
+-- green sparkles plus small falling leaves. Call before/after cloning the animal.
+function SporeVFX.Mutate(animal, position)
+	for _, side in { -1, 1 } do
+		local bud = Instance.new("Part")
+		bud.Name = "Tunas Briar"
+		bud.Shape = Enum.PartType.Ball
+		bud.Anchored, bud.CanCollide, bud.CanQuery, bud.CanTouch = true, false, false, false
+		bud.Material = Enum.Material.SmoothPlastic
+		bud.Color = C.sporeGreen
+		bud.Size = V(0.1, 0.1, 0.1)
+		bud.Position = position + V(side * 0.48, 4, 0.7)
+		bud.Parent = animal
+		TweenService:Create(
+			bud,
+			TweenInfo.new(0.3, Enum.EasingStyle.Back, Enum.EasingDirection.Out),
+			{ Size = V(1.25, 0.75, 0.85) }
+		):Play()
+	end
+
+	local holder = anchor(workspace, "Tunas Naik", position + V(0, 1.2, 0), V(2, 2, 2))
+	emitter(holder, {
+		Name = "Kilau Tunas",
+		Texture = SporeVFX.Textures.sparkle,
+		Rate = 25,
+		Lifetime = NumberRange.new(1),
+		Speed = NumberRange.new(3),
+		SpreadAngle = Vector2.new(12, 12),
+		Acceleration = V(0, 1.5, 0),
+		Size = NumberSequence.new({
+			NumberSequenceKeypoint.new(0, 0.25),
+			NumberSequenceKeypoint.new(0.4, 0.7),
+			NumberSequenceKeypoint.new(1, 0.15),
+		}),
+		Transparency = fadeInOut(0),
+		Color = gradient(C.sporeYellow, C.sporeGreen),
+		Rotation = NumberRange.new(0, 360),
+		RotSpeed = NumberRange.new(-60, 60),
+	})
+	emitter(holder, {
+		Name = "Daun Kecil",
+		Texture = SporeVFX.Textures.leaf,
+		Rate = 12,
+		Lifetime = NumberRange.new(1.1),
+		Speed = NumberRange.new(2, 3.4),
+		SpreadAngle = Vector2.new(55, 25),
+		Drag = 1.5,
+		Acceleration = V(0, 0.6, 0),
+		Size = NumberSequence.new({
+			NumberSequenceKeypoint.new(0, 0.2),
+			NumberSequenceKeypoint.new(0.2, 0.5),
+			NumberSequenceKeypoint.new(1, 0.15),
+		}),
+		Transparency = fadeInOut(0),
+		Color = gradient(C.sporeGreen, C.briar),
+		Orientation = Enum.ParticleOrientation.VelocityPerpendicular,
+		Rotation = NumberRange.new(0, 360),
+		RotSpeed = NumberRange.new(-180, 180),
+	})
+	Debris:AddItem(holder, 1.7)
+	return holder
+end
+
+-- Small cream puff + a little mushroom icon that floats up. Harvest spot ~chest height.
+function SporeVFX.Harvest(position)
+	local holder = anchor(workspace, "Panen Jamur", position, V(1, 1, 1))
+	local puff = emitter(holder, {
+		Name = "Puff Panen",
+		Texture = SporeVFX.Textures.puff,
+		Rate = 0,
+		Lifetime = NumberRange.new(0.55),
+		Speed = NumberRange.new(1.8),
+		SpreadAngle = Vector2.new(180, 180),
+		Drag = 3,
+		Size = NumberSequence.new({
+			NumberSequenceKeypoint.new(0, 0.4),
+			NumberSequenceKeypoint.new(0.4, 1),
+			NumberSequenceKeypoint.new(1, 0.4),
+		}),
+		Transparency = fadeInOut(0.15),
+		Color = gradient(C.white, C.cream),
+		Rotation = NumberRange.new(0, 360),
+	})
+	puff:Emit(12)
+	Debris:AddItem(holder, 1.2)
+
+	local icon = Instance.new("Model")
+	icon.Name = "Ikon Jamur Melayang"
+	icon.Parent = workspace
+	local start = position + V(0, 0.2, 0)
+	local stem = Instance.new("Part")
+	stem.Name, stem.Shape = "Batang", Enum.PartType.Ball
+	stem.Anchored, stem.CanCollide, stem.CanQuery, stem.CanTouch = true, false, false, false
+	stem.Material, stem.Color = Enum.Material.SmoothPlastic, C.cream
+	stem.Size, stem.Position = V(0.42, 0.72, 0.42), start + V(0, -0.4, 0)
+	stem.Parent = icon
+	local cap = Instance.new("Part")
+	cap.Name, cap.Shape = "Tudung", Enum.PartType.Ball
+	cap.Anchored, cap.CanCollide, cap.CanQuery, cap.CanTouch = true, false, false, false
+	cap.Material, cap.Color = Enum.Material.SmoothPlastic, C.cap
+	cap.Size, cap.Position = V(1.05, 0.55, 1.05), start
+	cap.Parent = icon
+	for _, part in { stem, cap } do
+		TweenService:Create(
+			part,
+			TweenInfo.new(0.9, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+			{ Position = part.Position + V(0, 2.6, 0), Transparency = 1 }
+		):Play()
+	end
+	Debris:AddItem(icon, 1.1)
+	return icon
+end
+
+-- Ground light ring (16 neon specks expanding outward) + disc-shaped leaf confetti.
+function SporeVFX.Collect(position)
+	local holder = anchor(workspace, "Koleksi Masuk", position, V(4, 0.2, 4))
+	local ring = Instance.new("Folder")
+	ring.Name = "Ring Cahaya"
+	ring.Parent = holder
+	for i = 1, 16 do
+		local angle = (i - 1) / 16 * TAU
+		local dir = V(math.cos(angle), 0, math.sin(angle))
+		local speck = Instance.new("Part")
+		speck.Name, speck.Shape = "Cahaya", Enum.PartType.Ball
+		speck.Anchored, speck.CanCollide, speck.CanQuery, speck.CanTouch = true, false, false, false
+		speck.Material, speck.Color = Enum.Material.Neon, C.ring
+		speck.Size = V(0.45, 0.18, 0.45)
+		speck.Position = position + dir * 0.8
+		speck.Parent = ring
+		TweenService:Create(
+			speck,
+			TweenInfo.new(0.55, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+			{ Position = position + dir * 3.2, Transparency = 1, Size = V(0.12, 0.06, 0.12) }
+		):Play()
+	end
+
+	local leaves = emitter(holder, {
+		Name = "Konfeti Daun",
+		Texture = SporeVFX.Textures.leaf,
+		Rate = 0,
+		Lifetime = NumberRange.new(0.9, 1.3),
+		Speed = NumberRange.new(3.5, 6),
+		SpreadAngle = Vector2.new(180, 180),
+		Drag = 1.2,
+		Acceleration = V(0, -5, 0),
+		Size = NumberSequence.new({
+			NumberSequenceKeypoint.new(0, 0.25),
+			NumberSequenceKeypoint.new(0.25, 0.6),
+			NumberSequenceKeypoint.new(1, 0.2),
+		}),
+		Transparency = fadeInOut(0),
+		Color = ColorSequence.new({
+			ColorSequenceKeypoint.new(0, C.sporeYellow),
+			ColorSequenceKeypoint.new(0.35, C.sporeGreen),
+			ColorSequenceKeypoint.new(0.7, C.pink),
+			ColorSequenceKeypoint.new(1, C.lightGreen),
+		}),
+		Orientation = Enum.ParticleOrientation.VelocityPerpendicular,
+		Rotation = NumberRange.new(0, 360),
+		RotSpeed = NumberRange.new(-200, 200),
+	})
+	pcall(function()
+		leaves.Shape = Enum.ParticleEmitterShape.Disc
+		leaves.ShapeStyle = Enum.ParticleEmitterShapeStyle.Volume
+		leaves.ShapeInOut = Enum.ParticleEmitterShapeInOut.Outward
+		leaves.ShapePartial = 1
+	end)
+	leaves:Emit(50)
+	Debris:AddItem(holder, 1.8)
+	return holder
+end
+
+return SporeVFX
+]]></string>
+      </Properties>
+    </Item>
+    <Item class="ModuleScript" referent="3">
+      <Properties>
+        <string name="Name">ThrowRules</string>
+        <string name="Source"><![CDATA[local Rules = { chargeTime = 1.2, radius = 10.5 }
+
+function Rules.distance(seconds)
+	return 8 + 20 * math.clamp(seconds / Rules.chargeTime, 0, 1)
+end
+
+function Rules.hits(x, z)
+	return x * x + z * z <= Rules.radius ^ 2
+end
+
+return Rules
+]]></string>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="ServerScriptService" referent="4">
+    <Properties>
+      <string name="Name">ServerScriptService</string>
+    </Properties>
+    <Item class="Script" referent="5">
+      <Properties>
+        <string name="Name">PadangTunas</string>
+        <token name="RunContext">0</token>
+        <string name="Source"><![CDATA[local Players = game:GetService("Players")
+local Storage = game:GetService("ReplicatedStorage")
+local Debris = game:GetService("Debris")
+local rules = require(Storage.ThrowRules)
+local vfx = require(Storage.SporeVFX)
+local remote = Storage.Lempar
+local garden, pad, meadow = workspace.Kebun, workspace.AreaLempar, workspace.Meadow
+local V = Vector3.new
+local cream = Color3.fromRGB(234, 218, 180)
+local cap = Color3.fromRGB(209, 105, 62)
+local charging, busy = {}, {}
+
+local function oval(parent, name, position, size, color)
+	local p = Instance.new("Part")
+	p.Name, p.Shape = name, Enum.PartType.Ball
+	p.Anchored, p.CanCollide, p.CanQuery, p.CanTouch = true, false, false, false
+	p.Size, p.Position, p.Color = size, position, color
+	p.Parent = parent
+	return p
+end
+
+local function label(part, text, offset)
+	local sign = Instance.new("BillboardGui")
+	sign.Size = UDim2.fromOffset(155, 26)
+	sign.StudsOffsetWorldSpace = offset or V(0, 4, 0)
+	sign.MaxDistance = 52
+	sign.Parent = part
+	local caption = Instance.new("TextLabel")
+	caption.Size, caption.BackgroundTransparency = UDim2.fromScale(1, 1), 0.2
+	caption.BackgroundColor3, caption.TextColor3 = Color3.fromRGB(40, 49, 34), cream
+	caption.Text, caption.TextSize = text, 16
+	caption.Parent = sign
+end
+label(garden, "KEBUN BRIAR")
+label(pad, "AREA LEMPAR", V(0, 0.4, 5.5))
+label(meadow, "MEADOW", V(0, 7, 0))
+for _, x in {-2, 0, 2} do
+	local base = garden.Position + V(x, 0.9, x * 0.3)
+	oval(garden, "Batang", base, V(0.65, 1.4, 0.65), cream)
+	oval(garden, "Tudung", base + V(0, 0.7, 0), V(2, 0.85, 2), cap)
+end
+
+local function rabbit(position)
+	local model = Instance.new("Model")
+	model.Name = "Kelinci Meadow"
+	model.Parent = workspace
+	oval(model, "Badan", position + V(0, 1, 0), V(2, 2.1, 2.6), cream)
+	oval(model, "Kepala", position + V(0, 2, 0.8), V(1.65, 1.55, 1.55), cream)
+	for _, side in {-1, 1} do
+		oval(model, "Telinga", position + V(side * 0.43, 3.2, 0.7), V(0.55, 1.9, 0.5), cream)
+		oval(model, "Mata", position + V(side * 0.49, 2.13, 1.4), V(0.24, 0.27, 0.22), Color3.fromRGB(48, 37, 32))
+	end
+	return model
+end
+rabbit(meadow.Position + V(0, 0.75, 0))
+
+local function rootOf(player)
+	local character = player.Character
+	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+	return humanoid and humanoid.Health > 0 and character:FindFirstChild("HumanoidRootPart")
+end
+
+local harvest = Instance.new("ProximityPrompt")
+harvest.ActionText, harvest.ObjectText = "Panen gratis", "Spore Briar"
+harvest.RequiresLineOfSight = false
+harvest.Parent = garden
+harvest.Triggered:Connect(function(player)
+	local root = rootOf(player)
+	if root and (root.Position - garden.Position).Magnitude <= 12 and not busy[player] then
+		player:SetAttribute("Briar", 1)
+		vfx.Harvest(root.Position + V(0, 2.4, 0))
+	end
+end)
+
+remote.OnServerEvent:Connect(function(player, action, aim)
+	if action == "cancel" then charging[player] = nil return end
+	local root = rootOf(player)
+	if not root or busy[player] or player:GetAttribute("Briar") ~= 1 then return end
+	local offset = root.Position - pad.Position
+	if math.abs(offset.X) > 6.5 or math.abs(offset.Z) > 4 or math.abs(offset.Y) > 7 then
+		charging[player] = nil
+		return
+	end
+	if action == "start" then
+		charging[player] = charging[player] or os.clock()
+		return
+	end
+	if action ~= "release" or not charging[player] or typeof(aim) ~= "Vector3" then return end
+	local flat = V(aim.X, 0, aim.Z)
+	if not (flat.Magnitude > 0.9 and flat.Magnitude < 1.1) then return end
+	local start = root.Position + V(0, 1, 0)
+	local endXZ = root.Position + flat.Unit * rules.distance(os.clock() - charging[player])
+	local finish = V(endXZ.X, 1.9, endXZ.Z)
+	local delta = finish - meadow.Position
+	local hit = rules.hits(delta.X, delta.Z)
+	charging[player], busy[player] = nil, true
+	player:SetAttribute("Briar", 0)
+	local seed = oval(workspace, "Spore Briar", start, V(0.85, 0.65, 0.85), cap)
+	vfx.Throw(seed)
+	Debris:AddItem(seed, 2)
+	for step = 1, 14 do
+		local t = step / 14
+		seed.Position = start:Lerp(finish, t) + V(0, 22 * t * (1 - t), 0)
+		task.wait(0.04)
+	end
+	seed:Destroy()
+	if player.Parent ~= Players then return end
+	if hit then
+		local animal = rabbit(finish)
+		Debris:AddItem(animal, 5)
+		vfx.Burst(finish + V(0, 1.6, 0))
+		vfx.Mutate(animal, finish)
+		vfx.Collect(V(finish.X, finish.Y - 0.1, finish.Z))
+		player:SetAttribute("KelinciBriar", (player:GetAttribute("KelinciBriar") or 0) + 1)
+	else
+		player:SetAttribute("Briar", 1)
+	end
+	busy[player] = nil
+	remote:FireClient(player, hit and "Kelinci Briar masuk koleksi!" or "Meleset. Jamur kembali ke tas.")
+end)
+Players.PlayerRemoving:Connect(function(player)
+	charging[player], busy[player] = nil, nil
+end)
+]]></string>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="StarterPlayer" referent="6">
+    <Properties>
+      <string name="Name">StarterPlayer</string>
+    </Properties>
+    <Item class="StarterPlayerScripts" referent="7">
+      <Properties>
+        <string name="Name">StarterPlayerScripts</string>
+      </Properties>
+      <Item class="LocalScript" referent="8">
+        <Properties>
+          <string name="Name">LemparBriar</string>
+          <string name="Source"><![CDATA[local Players = game:GetService("Players")
+local Storage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local Input = game:GetService("UserInputService")
+local player = Players.LocalPlayer
+local rules = require(Storage:WaitForChild("ThrowRules"))
+local remote = Storage:WaitForChild("Lempar")
+local pad = workspace:WaitForChild("AreaLempar")
+local gui = Instance.new("ScreenGui")
+gui.Name, gui.ResetOnSpawn = "PadangTunas", false
+gui.Parent = player:WaitForChild("PlayerGui")
+local function panel(class, size, pos)
+	local box = Instance.new(class)
+	box.Size, box.Position = size, pos
+	box.AnchorPoint = Vector2.new(0.5, 0)
+	box.BackgroundColor3 = Color3.fromRGB(41, 51, 37)
+	box.TextColor3 = Color3.fromRGB(248, 239, 213)
+	box.Font, box.TextSize = Enum.Font.GothamMedium, 15
+	box.TextWrapped = true
+	box.Parent = gui
+	return box
+end
+local status = panel("TextLabel", UDim2.new(0.9, 0, 0, 52), UDim2.fromScale(0.5, 0.02))
+local button = panel("TextButton", UDim2.fromOffset(162, 50), UDim2.fromScale(0.5, 0.79))
+local marker = Instance.new("Part")
+marker.Name = "Perkiraan jatuh"
+marker.Shape = Enum.PartType.Cylinder
+marker.Size = Vector3.new(0.15, 2, 2)
+marker.Orientation = Vector3.new(0, 0, 90)
+marker.Material = Enum.Material.Neon
+marker.Color = Color3.fromRGB(255, 205, 99)
+marker.Anchored, marker.CanCollide, marker.CanTouch, marker.CanQuery = true, false, false, false
+marker.Transparency = 1
+marker.Parent = workspace
+local held, started, message, messageUntil = nil, 0, "", 0
+local function direction()
+	local v = workspace.CurrentCamera.CFrame.LookVector
+	local flat = Vector3.new(v.X, 0, v.Z)
+	return flat.Magnitude > 0.01 and flat.Unit or Vector3.new(0, 0, -1)
+end
+local function cancel()
+	if held then remote:FireServer("cancel") end
+	held = nil
+end
+button.InputBegan:Connect(function(input)
+	local kind = input.UserInputType
+	if held or (kind ~= Enum.UserInputType.Touch and kind ~= Enum.UserInputType.MouseButton1) then return end
+	held, started = input, os.clock()
+	remote:FireServer("start")
+end)
+Input.InputEnded:Connect(function(input)
+	if not held or input.UserInputType ~= held.UserInputType then return end
+	held = nil
+	remote:FireServer("release", direction())
+end)
+Input.WindowFocusReleased:Connect(cancel)
+player.CharacterRemoving:Connect(cancel)
+remote.OnClientEvent:Connect(function(text)
+	message, messageUntil = text, os.clock() + 2.5
+end)
+RunService.RenderStepped:Connect(function()
+	local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+	local delta = root and root.Position - pad.Position
+	local onPad = delta and math.abs(delta.X) <= 6.5 and math.abs(delta.Z) <= 4 and math.abs(delta.Y) <= 7
+	local ready = player:GetAttribute("Briar") == 1
+	button.Visible = ready and onPad == true
+	if held and not button.Visible then cancel() end
+	local humanoid = root and root.Parent and root.Parent:FindFirstChildOfClass("Humanoid")
+	if humanoid then
+		humanoid.CameraOffset = onPad and Vector3.new(2.6, 1.4, 0) or Vector3.zero
+	end
+	local hint = "Panen jamur oranye di Kebun Briar."
+	if ready then
+		hint = onPad and "Arahkan kamera ke kelinci. Lepas saat penanda masuk Meadow." or "Bawa Briar ke lantai kayu AREA LEMPAR."
+	end
+	local count = player:GetAttribute("KelinciBriar") or 0
+	status.Text = string.format("Briar: %d   ·   Koleksi Kelinci Briar: %d\n%s", ready and 1 or 0, count, os.clock() < messageUntil and message or hint)
+	button.Text = "Tahan untuk lempar"
+	marker.Transparency = 1
+	if held and root then
+		local elapsed = os.clock() - started
+		local target = root.Position + direction() * rules.distance(elapsed)
+		marker.Position = Vector3.new(target.X, 1.95, target.Z)
+		marker.Transparency = 0.15
+		button.Text = string.format("Lepas · %d%%", math.min(100, math.floor(elapsed / rules.chargeTime * 100)))
+	end
+end)
+]]></string>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="Workspace" referent="9">
+    <Properties>
+      <string name="Name">Workspace</string>
+      <bool name="NeedsPivotMigration">false</bool>
+    </Properties>
+    <Item class="Part" referent="10">
+      <Properties>
+        <string name="Name">AreaLempar</string>
+        <bool name="Anchored">true</bool>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>1.3</Y>
+          <Z>2</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">11569756</Color3uint8>
+        <token name="Material">528</token>
+        <Vector3 name="size">
+          <X>12</X>
+          <Y>0.6</Y>
+          <Z>7</Z>
+        </Vector3>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="11">
+      <Properties>
+        <string name="Name">Kebun</string>
+        <bool name="Anchored">true</bool>
+        <CoordinateFrame name="CFrame">
+          <X>-6</X>
+          <Y>1.5</Y>
+          <Z>10</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">6375216</Color3uint8>
+        <token name="Material">1360</token>
+        <Vector3 name="size">
+          <X>7</X>
+          <Y>1</Y>
+          <Z>5</Z>
+        </Vector3>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="12">
+      <Properties>
+        <string name="Name">Meadow</string>
+        <bool name="Anchored">true</bool>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>1</Y>
+          <Z>-16</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">9550428</Color3uint8>
+        <token name="Material">1280</token>
+        <token name="shape">0</token>
+        <Vector3 name="size">
+          <X>21</X>
+          <Y>1.5</Y>
+          <Z>21</Z>
+        </Vector3>
+      </Properties>
+    </Item>
+    <Item class="SpawnLocation" referent="13">
+      <Properties>
+        <string name="Name">Spawn</string>
+        <bool name="Anchored">true</bool>
+        <CoordinateFrame name="CFrame">
+          <X>0</X>
+          <Y>1.5</Y>
+          <Z>16</Z>
+          <R00>1</R00>
+          <R01>0</R01>
+          <R02>0</R02>
+          <R10>0</R10>
+          <R11>1</R11>
+          <R12>0</R12>
+          <R20>0</R20>
+          <R21>0</R21>
+          <R22>1</R22>
+        </CoordinateFrame>
+        <Color3uint8 name="Color3uint8">9731420</Color3uint8>
+        <int name="Duration">0</int>
+        <bool name="Neutral">true</bool>
+        <Vector3 name="size">
+          <X>7</X>
+          <Y>1</Y>
+          <Z>7</Z>
+        </Vector3>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="14">
+      <Properties>
+        <string name="Name">Tanah</string>
+        <bool name="Anchored">true</bool>
+        <Color3uint8 name="Color3uint8">5404751</Color3uint8>
+        <token name="Material">1280</token>
+        <Vector3 name="size">
+          <X>120</X>
+          <Y>2</Y>
+          <Z>100</Z>
+        </Vector3>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>

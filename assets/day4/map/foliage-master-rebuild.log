@@ -1,0 +1,561 @@
+{
+  "status": "PASS",
+  "blender": "4.5.18 LTS",
+  "render_engine": "CYCLES",
+  "render_device": "CPU",
+  "deliverables": {
+    "master": "assets/day4/PadangTunas_Master.blend",
+    "world": "assets/day4/World.model.json",
+    "world_compatibility_copy": "World.model.json",
+    "exports": "assets/day4/exports/map",
+    "previews": "assets/day4/previews/map"
+  },
+  "roblox_geometry": "editable primitive stand-ins; generated Blender geometry is in the master and FBX exports",
+  "world": {
+    "ground_bounds_min_xyz": [
+      -160.0,
+      -5.0,
+      -1055.0
+    ],
+    "ground_bounds_max_xyz": [
+      160.0,
+      1.0,
+      145.0
+    ],
+    "size_studs": [
+      320,
+      6,
+      1200
+    ],
+    "ground_top_y": 1,
+    "ground_piece_count": 6,
+    "origin_pad_xz": [
+      0,
+      2
+    ],
+    "rabbit_xz": [
+      0,
+      -16
+    ],
+    "spawn_xyz": [
+      0,
+      1.5,
+      16
+    ]
+  },
+  "stations": [
+    {
+      "station": 1,
+      "center": [
+        44,
+        1,
+        -145
+      ],
+      "pad_target": [
+        44,
+        1,
+        -163
+      ],
+      "garden_target": [
+        37,
+        1,
+        -138
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 2,
+      "center": [
+        -44,
+        1,
+        -345
+      ],
+      "pad_target": [
+        -44,
+        1,
+        -363
+      ],
+      "garden_target": [
+        -51,
+        1,
+        -338
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 3,
+      "center": [
+        44,
+        1,
+        -545
+      ],
+      "pad_target": [
+        44,
+        1,
+        -563
+      ],
+      "garden_target": [
+        37,
+        1,
+        -538
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 4,
+      "center": [
+        -44,
+        1,
+        -745
+      ],
+      "pad_target": [
+        -44,
+        1,
+        -763
+      ],
+      "garden_target": [
+        -51,
+        1,
+        -738
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 5,
+      "center": [
+        44,
+        1,
+        -945
+      ],
+      "pad_target": [
+        44,
+        1,
+        -963
+      ],
+      "garden_target": [
+        37,
+        1,
+        -938
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    }
+  ],
+  "path_connectivity": [
+    {
+      "station": 1,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 2,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 3,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 4,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 5,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    }
+  ],
+  "throw_lane_count": 6,
+  "throw_lane_proxy_collisions": [],
+  "asset_counts": {
+    "trees": 8,
+    "bushes": 8,
+    "flowers": 12,
+    "mushrooms": 6,
+    "rocks": 5,
+    "fences": 4,
+    "platforms": 4,
+    "bridges": 5,
+    "arches": 6,
+    "signs": 6,
+    "gardens": 3,
+    "houses": 3,
+    "terrain": 6
+  },
+  "fbx_counts": {
+    "trees": 8,
+    "bushes": 8,
+    "flowers": 12,
+    "mushrooms": 6,
+    "rocks": 5,
+    "fences": 4,
+    "platforms": 4,
+    "bridges": 5,
+    "arches": 6,
+    "signs": 6,
+    "gardens": 3,
+    "houses": 3,
+    "terrain": 6
+  },
+  "asset_total": 76,
+  "missing_assets": [],
+  "nonclosed_assets": {},
+  "max_asset_triangles": 2572,
+  "world_instances": 427,
+  "world_parts": 298,
+  "scripts": [],
+  "unanchored_parts": [],
+  "placement_count": 110,
+  "previews": [
+    "assets/day4/previews/map/topdown.png",
+    "assets/day4/previews/map/isometric.png",
+    "assets/day4/previews/map/village.png"
+  ],
+  "limitations": [
+    "Rojo model.json uses editable primitive visual stand-ins; Blender/FBX carry final modular mesh art.",
+    "No Studio playtest, runtime animal/pad creation, upload or publish performed.",
+    "Numeric QA is static geometry and lane clearance; device frame rate and live collisions require Studio."
+  ]
+}
+WORLD_AND_QA_READY
+Info: Saved as "PadangTunas_Master.blend"
+Info: Saved as "PadangTunas_Master.blend"
+Info: Saved as "PadangTunas_Master.blend"
+{
+  "status": "PASS",
+  "blender": "4.5.18 LTS",
+  "render_engine": "CYCLES",
+  "render_device": "CPU",
+  "deliverables": {
+    "master": "assets/day4/PadangTunas_Master.blend",
+    "world": "assets/day4/World.model.json",
+    "world_compatibility_copy": "World.model.json",
+    "exports": "assets/day4/exports/map",
+    "previews": "assets/day4/previews/map"
+  },
+  "roblox_geometry": "editable primitive stand-ins; generated Blender geometry is in the master and FBX exports",
+  "world": {
+    "ground_bounds_min_xyz": [
+      -160.0,
+      -5.0,
+      -1055.0
+    ],
+    "ground_bounds_max_xyz": [
+      160.0,
+      1.0,
+      145.0
+    ],
+    "size_studs": [
+      320,
+      6,
+      1200
+    ],
+    "ground_top_y": 1,
+    "ground_piece_count": 6,
+    "origin_pad_xz": [
+      0,
+      2
+    ],
+    "rabbit_xz": [
+      0,
+      -16
+    ],
+    "spawn_xyz": [
+      0,
+      1.5,
+      16
+    ]
+  },
+  "stations": [
+    {
+      "station": 1,
+      "center": [
+        44,
+        1,
+        -145
+      ],
+      "pad_target": [
+        44,
+        1,
+        -163
+      ],
+      "garden_target": [
+        37,
+        1,
+        -138
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 2,
+      "center": [
+        -44,
+        1,
+        -345
+      ],
+      "pad_target": [
+        -44,
+        1,
+        -363
+      ],
+      "garden_target": [
+        -51,
+        1,
+        -338
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 3,
+      "center": [
+        44,
+        1,
+        -545
+      ],
+      "pad_target": [
+        44,
+        1,
+        -563
+      ],
+      "garden_target": [
+        37,
+        1,
+        -538
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 4,
+      "center": [
+        -44,
+        1,
+        -745
+      ],
+      "pad_target": [
+        -44,
+        1,
+        -763
+      ],
+      "garden_target": [
+        -51,
+        1,
+        -738
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 5,
+      "center": [
+        44,
+        1,
+        -945
+      ],
+      "pad_target": [
+        44,
+        1,
+        -963
+      ],
+      "garden_target": [
+        37,
+        1,
+        -938
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    }
+  ],
+  "path_connectivity": [
+    {
+      "station": 1,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 2,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 3,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 4,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 5,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    }
+  ],
+  "throw_lane_count": 6,
+  "throw_lane_proxy_collisions": [],
+  "asset_counts": {
+    "trees": 8,
+    "bushes": 8,
+    "flowers": 12,
+    "mushrooms": 6,
+    "rocks": 5,
+    "fences": 4,
+    "platforms": 4,
+    "bridges": 5,
+    "arches": 6,
+    "signs": 6,
+    "gardens": 3,
+    "houses": 3,
+    "terrain": 6
+  },
+  "fbx_counts": {
+    "trees": 8,
+    "bushes": 8,
+    "flowers": 12,
+    "mushrooms": 6,
+    "rocks": 5,
+    "fences": 4,
+    "platforms": 4,
+    "bridges": 5,
+    "arches": 6,
+    "signs": 6,
+    "gardens": 3,
+    "houses": 3,
+    "terrain": 6
+  },
+  "asset_total": 76,
+  "missing_assets": [],
+  "nonclosed_assets": {},
+  "max_asset_triangles": 2572,
+  "world_instances": 427,
+  "world_parts": 298,
+  "scripts": [],
+  "unanchored_parts": [],
+  "placement_count": 110,
+  "previews": [
+    "assets/day4/previews/map/topdown.png",
+    "assets/day4/previews/map/isometric.png",
+    "assets/day4/previews/map/village.png"
+  ],
+  "limitations": [
+    "Rojo model.json uses editable primitive visual stand-ins; Blender/FBX carry final modular mesh art.",
+    "No Studio playtest, runtime animal/pad creation, upload or publish performed.",
+    "Numeric QA is static geometry and lane clearance; device frame rate and live collisions require Studio."
+  ]
+}
+DAY4_MAP_COMPLETE
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+
+Blender quit
+

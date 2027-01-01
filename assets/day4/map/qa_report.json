@@ -1,0 +1,1527 @@
+{
+  "status": "PASS",
+  "blender": "4.5.18 LTS",
+  "render_engine": "CYCLES",
+  "render_device": "CPU",
+  "deliverables": {
+    "master": "assets/day4/PadangTunas_Master.blend",
+    "world": "assets/day4/World.model.json",
+    "world_compatibility_copy": "World.model.json",
+    "exports": "assets/day4/exports/map",
+    "previews": "assets/day4/previews/map"
+  },
+  "roblox_geometry": "editable primitive stand-ins; generated Blender geometry is in the master and FBX exports",
+  "world": {
+    "ground_bounds_min_xyz": [
+      -160.0,
+      -5.0,
+      -1055.0
+    ],
+    "ground_bounds_max_xyz": [
+      160.0,
+      1.0,
+      145.0
+    ],
+    "size_studs": [
+      320,
+      6,
+      1200
+    ],
+    "ground_top_y": 1,
+    "ground_piece_count": 6,
+    "origin_pad_xz": [
+      0,
+      2
+    ],
+    "rabbit_xz": [
+      0,
+      -16
+    ],
+    "spawn_xyz": [
+      0,
+      1.5,
+      16
+    ]
+  },
+  "stations": [
+    {
+      "station": 1,
+      "center": [
+        44,
+        1,
+        -145
+      ],
+      "pad_target": [
+        44,
+        1,
+        -163
+      ],
+      "garden_target": [
+        37,
+        1,
+        -138
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 2,
+      "center": [
+        -44,
+        1,
+        -345
+      ],
+      "pad_target": [
+        -44,
+        1,
+        -363
+      ],
+      "garden_target": [
+        -51,
+        1,
+        -338
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 3,
+      "center": [
+        44,
+        1,
+        -545
+      ],
+      "pad_target": [
+        44,
+        1,
+        -563
+      ],
+      "garden_target": [
+        37,
+        1,
+        -538
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 4,
+      "center": [
+        -44,
+        1,
+        -745
+      ],
+      "pad_target": [
+        -44,
+        1,
+        -763
+      ],
+      "garden_target": [
+        -51,
+        1,
+        -738
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    },
+    {
+      "station": 5,
+      "center": [
+        44,
+        1,
+        -945
+      ],
+      "pad_target": [
+        44,
+        1,
+        -963
+      ],
+      "garden_target": [
+        37,
+        1,
+        -938
+      ],
+      "flat_top": 1,
+      "reserved_size": [
+        50,
+        62
+      ]
+    }
+  ],
+  "path_connectivity": [
+    {
+      "station": 1,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 2,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 3,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 4,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    },
+    {
+      "station": 5,
+      "central_and_loop_connections": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "connected": true
+    }
+  ],
+  "throw_lane_count": 6,
+  "throw_lane_proxy_collisions": [],
+  "asset_counts": {
+    "trees": 8,
+    "bushes": 8,
+    "flowers": 12,
+    "mushrooms": 6,
+    "rocks": 5,
+    "fences": 4,
+    "platforms": 4,
+    "bridges": 5,
+    "arches": 6,
+    "signs": 6,
+    "gardens": 3,
+    "houses": 3,
+    "terrain": 6
+  },
+  "fbx_counts": {
+    "trees": 8,
+    "bushes": 8,
+    "flowers": 12,
+    "mushrooms": 6,
+    "rocks": 5,
+    "fences": 4,
+    "platforms": 4,
+    "bridges": 5,
+    "arches": 6,
+    "signs": 6,
+    "gardens": 3,
+    "houses": 3,
+    "terrain": 6
+  },
+  "asset_total": 76,
+  "missing_assets": [],
+  "nonclosed_assets": {},
+  "max_asset_triangles": 2572,
+  "world_instances": 427,
+  "world_parts": 298,
+  "scripts": [],
+  "unanchored_parts": [],
+  "placement_count": 110,
+  "placements": [
+    {
+      "name": "arch_01",
+      "category": "arches",
+      "pos": [
+        0,
+        1,
+        64
+      ],
+      "yaw": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "arch_02",
+      "category": "arches",
+      "pos": [
+        0,
+        1,
+        -54
+      ],
+      "yaw": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "arch_03",
+      "category": "arches",
+      "pos": [
+        0,
+        1,
+        -254
+      ],
+      "yaw": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "arch_04",
+      "category": "arches",
+      "pos": [
+        0,
+        1,
+        -454
+      ],
+      "yaw": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "arch_05",
+      "category": "arches",
+      "pos": [
+        0,
+        1,
+        -654
+      ],
+      "yaw": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "arch_06",
+      "category": "arches",
+      "pos": [
+        0,
+        1,
+        -854
+      ],
+      "yaw": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "sign_02",
+      "category": "signs",
+      "pos": [
+        15,
+        1,
+        -90
+      ],
+      "yaw": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "sign_03",
+      "category": "signs",
+      "pos": [
+        -15,
+        1,
+        -290
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1.0
+    },
+    {
+      "name": "sign_04",
+      "category": "signs",
+      "pos": [
+        15,
+        1,
+        -490
+      ],
+      "yaw": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "sign_05",
+      "category": "signs",
+      "pos": [
+        -15,
+        1,
+        -690
+      ],
+      "yaw": 3.141592653589793,
+      "scale": 1.0
+    },
+    {
+      "name": "sign_06",
+      "category": "signs",
+      "pos": [
+        15,
+        1,
+        -890
+      ],
+      "yaw": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "sign_01",
+      "category": "signs",
+      "pos": [
+        15,
+        1,
+        44
+      ],
+      "yaw": 0,
+      "scale": 1.0
+    },
+    {
+      "name": "garden_01",
+      "category": "gardens",
+      "pos": [
+        -43,
+        1,
+        85
+      ],
+      "yaw": 0.0,
+      "scale": 1.0
+    },
+    {
+      "name": "garden_02",
+      "category": "gardens",
+      "pos": [
+        42,
+        1,
+        75
+      ],
+      "yaw": 0.08,
+      "scale": 1.0
+    },
+    {
+      "name": "garden_03",
+      "category": "gardens",
+      "pos": [
+        -55,
+        1,
+        25
+      ],
+      "yaw": 0.16,
+      "scale": 1.0
+    },
+    {
+      "name": "house_01",
+      "category": "houses",
+      "pos": [
+        -113,
+        1,
+        48
+      ],
+      "yaw": 0.15,
+      "scale": 1.0
+    },
+    {
+      "name": "house_02",
+      "category": "houses",
+      "pos": [
+        112,
+        1,
+        -294
+      ],
+      "yaw": -0.2,
+      "scale": 1.0
+    },
+    {
+      "name": "house_03",
+      "category": "houses",
+      "pos": [
+        -115,
+        1,
+        -889
+      ],
+      "yaw": 0.12,
+      "scale": 1.0
+    },
+    {
+      "name": "bridge_01",
+      "category": "bridges",
+      "pos": [
+        -82,
+        1,
+        -97
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": 1.0
+    },
+    {
+      "name": "bridge_02",
+      "category": "bridges",
+      "pos": [
+        82,
+        1,
+        -297
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": 1.0
+    },
+    {
+      "name": "bridge_03",
+      "category": "bridges",
+      "pos": [
+        -82,
+        1,
+        -497
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": 1.0
+    },
+    {
+      "name": "bridge_04",
+      "category": "bridges",
+      "pos": [
+        82,
+        1,
+        -697
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": 1.0
+    },
+    {
+      "name": "bridge_05",
+      "category": "bridges",
+      "pos": [
+        -82,
+        1,
+        -897
+      ],
+      "yaw": 1.5707963267948966,
+      "scale": 1.0
+    },
+    {
+      "name": "platform_01",
+      "category": "platforms",
+      "pos": [
+        118,
+        1,
+        -333
+      ],
+      "yaw": -0.12,
+      "scale": 1.0
+    },
+    {
+      "name": "platform_02",
+      "category": "platforms",
+      "pos": [
+        -118,
+        1,
+        -533
+      ],
+      "yaw": 0.12,
+      "scale": 1.0
+    },
+    {
+      "name": "platform_03",
+      "category": "platforms",
+      "pos": [
+        118,
+        1,
+        -733
+      ],
+      "yaw": -0.12,
+      "scale": 1.0
+    },
+    {
+      "name": "platform_04",
+      "category": "platforms",
+      "pos": [
+        -118,
+        1,
+        -933
+      ],
+      "yaw": 0.12,
+      "scale": 1.0
+    },
+    {
+      "name": "tree_01",
+      "category": "trees",
+      "pos": [
+        136.53523450197585,
+        1,
+        58.489641649503284
+      ],
+      "yaw": 1.453222643754346,
+      "scale": 1.117986615594913
+    },
+    {
+      "name": "tree_02",
+      "category": "trees",
+      "pos": [
+        106.39663396035954,
+        1,
+        -108.70859547711511
+      ],
+      "yaw": 0.8063099855912381,
+      "scale": 0.95448390045029
+    },
+    {
+      "name": "tree_03",
+      "category": "trees",
+      "pos": [
+        128.41042362066236,
+        1,
+        -282.38715158522893
+      ],
+      "yaw": -0.622231617554208,
+      "scale": 0.9216063985634816
+    },
+    {
+      "name": "tree_04",
+      "category": "trees",
+      "pos": [
+        76.34166257743868,
+        1,
+        -472.94693178665983
+      ],
+      "yaw": 2.290131547093841,
+      "scale": 0.9203449728013258
+    },
+    {
+      "name": "tree_05",
+      "category": "trees",
+      "pos": [
+        -121.32117480840941,
+        1,
+        -704.2653223935736
+      ],
+      "yaw": 0.7352775003355356,
+      "scale": 1.027125188582967
+    },
+    {
+      "name": "tree_06",
+      "category": "trees",
+      "pos": [
+        102.44868011985008,
+        1,
+        -942.144948227765
+      ],
+      "yaw": 1.780054865914142,
+      "scale": 0.9088172786375017
+    },
+    {
+      "name": "tree_07",
+      "category": "trees",
+      "pos": [
+        -84.48600589286566,
+        1,
+        79.90403241205388
+      ],
+      "yaw": 1.4142715846129894,
+      "scale": 0.9192984337538096
+    },
+    {
+      "name": "tree_08",
+      "category": "trees",
+      "pos": [
+        -102.41285055832321,
+        1,
+        -180.52669767495783
+      ],
+      "yaw": -1.5454767153523088,
+      "scale": 1.0161405588175119
+    },
+    {
+      "name": "bush_01",
+      "category": "bushes",
+      "pos": [
+        70.11087098289535,
+        1,
+        118.03158102689426
+      ],
+      "yaw": -0.03617217543377471,
+      "scale": 1.0931302831082172
+    },
+    {
+      "name": "bush_02",
+      "category": "bushes",
+      "pos": [
+        -122.52731771145379,
+        1,
+        -165.18713066076853
+      ],
+      "yaw": -2.8216000643245533,
+      "scale": 1.007662315446678
+    },
+    {
+      "name": "bush_03",
+      "category": "bushes",
+      "pos": [
+        104.58852286954927,
+        1,
+        -310.1631273141535
+      ],
+      "yaw": -2.1601419416535497,
+      "scale": 0.9772997682009298
+    },
+    {
+      "name": "bush_04",
+      "category": "bushes",
+      "pos": [
+        -65.03244008266046,
+        1,
+        -560.5420376922543
+      ],
+      "yaw": -0.35886387838980305,
+      "scale": 1.1094469051167615
+    },
+    {
+      "name": "bush_05",
+      "category": "bushes",
+      "pos": [
+        136.78317171899187,
+        1,
+        -690.3908019164479
+      ],
+      "yaw": 3.1391367198772784,
+      "scale": 1.0493912159795147
+    },
+    {
+      "name": "bush_06",
+      "category": "bushes",
+      "pos": [
+        -67.81158478031868,
+        1,
+        -1019.9075100012271
+      ],
+      "yaw": -1.094036445272713,
+      "scale": 0.9803547409870562
+    },
+    {
+      "name": "bush_07",
+      "category": "bushes",
+      "pos": [
+        -133.47322955868748,
+        1,
+        65.65753721924656
+      ],
+      "yaw": 0.286892344264845,
+      "scale": 1.0756003527168312
+    },
+    {
+      "name": "bush_08",
+      "category": "bushes",
+      "pos": [
+        -92.076241994851,
+        1,
+        -175.05753799917431
+      ],
+      "yaw": 1.3531492691388989,
+      "scale": 0.889835710219703
+    },
+    {
+      "name": "flower_01",
+      "category": "flowers",
+      "pos": [
+        -87.71236688494369,
+        1,
+        52.67947277993544
+      ],
+      "yaw": -3.0685475739060317,
+      "scale": 1.0877859588383385
+    },
+    {
+      "name": "flower_02",
+      "category": "flowers",
+      "pos": [
+        -92.38739136874682,
+        1,
+        -82.65967471382643
+      ],
+      "yaw": 0.5740017519499703,
+      "scale": 1.0066018384274729
+    },
+    {
+      "name": "flower_03",
+      "category": "flowers",
+      "pos": [
+        72.76049451674017,
+        1,
+        -325.59249497679116
+      ],
+      "yaw": -1.1228951898053903,
+      "scale": 1.0273698220195497
+    },
+    {
+      "name": "flower_04",
+      "category": "flowers",
+      "pos": [
+        111.21342152748474,
+        1,
+        -550.6554419271804
+      ],
+      "yaw": -2.3947169476451817,
+      "scale": 0.9930675627366368
+    },
+    {
+      "name": "flower_05",
+      "category": "flowers",
+      "pos": [
+        112.51792044360201,
+        1,
+        -795.8484704258906
+      ],
+      "yaw": -0.22007391196657666,
+      "scale": 1.0569300970349675
+    },
+    {
+      "name": "flower_06",
+      "category": "flowers",
+      "pos": [
+        136.2534851348778,
+        1,
+        -869.2352715920059
+      ],
+      "yaw": -2.0604278882455946,
+      "scale": 0.98923547623354
+    },
+    {
+      "name": "flower_07",
+      "category": "flowers",
+      "pos": [
+        -69.36184161576743,
+        1,
+        106.00891584438972
+      ],
+      "yaw": -2.0821318346915487,
+      "scale": 1.0719393238638995
+    },
+    {
+      "name": "flower_08",
+      "category": "flowers",
+      "pos": [
+        130.67962121257142,
+        1,
+        -202.35360128883218
+      ],
+      "yaw": 1.46682443912042,
+      "scale": 0.9651747853899366
+    },
+    {
+      "name": "flower_09",
+      "category": "flowers",
+      "pos": [
+        85.60198459751558,
+        1,
+        -271.27718314554966
+      ],
+      "yaw": 1.4827312438756381,
+      "scale": 0.9973321226446208
+    },
+    {
+      "name": "flower_10",
+      "category": "flowers",
+      "pos": [
+        105.660606543688,
+        1,
+        -535.7519286432247
+      ],
+      "yaw": 1.0205838626922636,
+      "scale": 0.9756805150235272
+    },
+    {
+      "name": "flower_11",
+      "category": "flowers",
+      "pos": [
+        -109.83651824642139,
+        1,
+        -781.1927261819867
+      ],
+      "yaw": -1.2731605684135106,
+      "scale": 0.979761454583098
+    },
+    {
+      "name": "flower_12",
+      "category": "flowers",
+      "pos": [
+        -85.20665980617963,
+        1,
+        -926.8772745916759
+      ],
+      "yaw": 1.238474199765295,
+      "scale": 1.1026919500898955
+    },
+    {
+      "name": "mushroom_01",
+      "category": "mushrooms",
+      "pos": [
+        -125.1381822984858,
+        1,
+        121.93947257302304
+      ],
+      "yaw": 0.8769262258661108,
+      "scale": 0.9661292564262974
+    },
+    {
+      "name": "mushroom_02",
+      "category": "mushrooms",
+      "pos": [
+        113.35678205553086,
+        1,
+        -192.8212863800889
+      ],
+      "yaw": 1.7514304016468447,
+      "scale": 1.042760082817717
+    },
+    {
+      "name": "mushroom_03",
+      "category": "mushrooms",
+      "pos": [
+        66.75638789228378,
+        1,
+        -278.42930737713425
+      ],
+      "yaw": 2.506843795435681,
+      "scale": 1.1045176954621745
+    },
+    {
+      "name": "mushroom_04",
+      "category": "mushrooms",
+      "pos": [
+        -70.25314326407097,
+        1,
+        -612.0195419942673
+      ],
+      "yaw": 1.930925858899812,
+      "scale": 0.9569571512350659
+    },
+    {
+      "name": "mushroom_05",
+      "category": "mushrooms",
+      "pos": [
+        84.37367123471742,
+        1,
+        -713.9806709503188
+      ],
+      "yaw": 1.538245980035116,
+      "scale": 1.0518364477171398
+    },
+    {
+      "name": "mushroom_06",
+      "category": "mushrooms",
+      "pos": [
+        121.38611453344082,
+        1,
+        -969.3732693980089
+      ],
+      "yaw": 0.4738022899574186,
+      "scale": 1.0872154565222447
+    },
+    {
+      "name": "rock_01",
+      "category": "rocks",
+      "pos": [
+        -70.7482426499889,
+        1,
+        24.77465211336517
+      ],
+      "yaw": -0.09560954157015722,
+      "scale": 0.9529779436861556
+    },
+    {
+      "name": "rock_02",
+      "category": "rocks",
+      "pos": [
+        89.89600034489334,
+        1,
+        -160.4581879372802
+      ],
+      "yaw": 0.4652574648517507,
+      "scale": 0.919852982377969
+    },
+    {
+      "name": "rock_03",
+      "category": "rocks",
+      "pos": [
+        88.27755955852446,
+        1,
+        -280.6660652688163
+      ],
+      "yaw": 2.449484187142618,
+      "scale": 1.0442659470758395
+    },
+    {
+      "name": "rock_04",
+      "category": "rocks",
+      "pos": [
+        -114.50003155174213,
+        1,
+        -611.1526886512419
+      ],
+      "yaw": -0.9762422608996744,
+      "scale": 0.9013882482666398
+    },
+    {
+      "name": "rock_05",
+      "category": "rocks",
+      "pos": [
+        64.78919104934388,
+        1,
+        -679.3372890817095
+      ],
+      "yaw": 3.0221394382036824,
+      "scale": 0.99158223850279
+    },
+    {
+      "name": "fence_01",
+      "category": "fences",
+      "pos": [
+        97.2298560183113,
+        1,
+        11.483583009526008
+      ],
+      "yaw": 1.2068040177365926,
+      "scale": 0.9795545460421393
+    },
+    {
+      "name": "fence_02",
+      "category": "fences",
+      "pos": [
+        99.19672053259168,
+        1,
+        -83.33395832008588
+      ],
+      "yaw": -1.4293948494282642,
+      "scale": 0.8914032484886611
+    },
+    {
+      "name": "fence_03",
+      "category": "fences",
+      "pos": [
+        -89.58349917042626,
+        1,
+        -310.64678521441874
+      ],
+      "yaw": 1.9308083399703433,
+      "scale": 1.1070119599918553
+    },
+    {
+      "name": "fence_04",
+      "category": "fences",
+      "pos": [
+        -74.3423831917204,
+        1,
+        -578.2744898828194
+      ],
+      "yaw": 3.049984283623246,
+      "scale": 0.9012578113491693
+    },
+    {
+      "name": "terrain_01",
+      "category": "terrain",
+      "pos": [
+        -95.91692764174095,
+        1,
+        119.34824268573331
+      ],
+      "yaw": 0.4094475403170992,
+      "scale": 1.0638952123684617
+    },
+    {
+      "name": "terrain_02",
+      "category": "terrain",
+      "pos": [
+        126.98902832539261,
+        1,
+        -145.7701831069689
+      ],
+      "yaw": 2.4792896800141353,
+      "scale": 1.1127196104568766
+    },
+    {
+      "name": "terrain_03",
+      "category": "terrain",
+      "pos": [
+        -108.05465863772011,
+        1,
+        -287.02708796500906
+      ],
+      "yaw": -2.8180741709474417,
+      "scale": 0.9213014456098647
+    },
+    {
+      "name": "terrain_04",
+      "category": "terrain",
+      "pos": [
+        -124.37994027583517,
+        1,
+        -579.7134642703564
+      ],
+      "yaw": 2.0562169290071273,
+      "scale": 0.9580402325744455
+    },
+    {
+      "name": "terrain_05",
+      "category": "terrain",
+      "pos": [
+        -119.34143215632957,
+        1,
+        -669.7686890637835
+      ],
+      "yaw": 1.5407282074719628,
+      "scale": 0.9997174392624709
+    },
+    {
+      "name": "terrain_06",
+      "category": "terrain",
+      "pos": [
+        118.13191245779174,
+        1,
+        -897.0420801665525
+      ],
+      "yaw": 1.9179813121717562,
+      "scale": 0.9012334841278925
+    },
+    {
+      "name": "tree_01",
+      "category": "trees",
+      "pos": [
+        75.32053624672251,
+        1,
+        80.42699184130085
+      ],
+      "yaw": -0.43582326509962765,
+      "scale": 1.037877149523832
+    },
+    {
+      "name": "tree_02",
+      "category": "trees",
+      "pos": [
+        98.12745341379238,
+        1,
+        -216.5155049690358
+      ],
+      "yaw": 1.7069416059517142,
+      "scale": 1.0568187010722014
+    },
+    {
+      "name": "tree_03",
+      "category": "trees",
+      "pos": [
+        -130.91681247343956,
+        1,
+        -415.9010232659515
+      ],
+      "yaw": -2.682410449735136,
+      "scale": 0.8658098301876397
+    },
+    {
+      "name": "tree_04",
+      "category": "trees",
+      "pos": [
+        -129.02917121730786,
+        1,
+        -473.2810454151787
+      ],
+      "yaw": 1.7172524498439614,
+      "scale": 1.1276004948130463
+    },
+    {
+      "name": "tree_05",
+      "category": "trees",
+      "pos": [
+        -103.0844843754516,
+        1,
+        -812.9558394254989
+      ],
+      "yaw": 0.22700502551684476,
+      "scale": 0.9419588231075224
+    },
+    {
+      "name": "tree_06",
+      "category": "trees",
+      "pos": [
+        83.04144549463794,
+        1,
+        -875.0475093862627
+      ],
+      "yaw": 0.3417599460572913,
+      "scale": 1.1756836230288197
+    },
+    {
+      "name": "tree_07",
+      "category": "trees",
+      "pos": [
+        101.22581893427113,
+        1,
+        96.91889188103414
+      ],
+      "yaw": -0.44649963868749776,
+      "scale": 1.0394769502523609
+    },
+    {
+      "name": "tree_08",
+      "category": "trees",
+      "pos": [
+        -120.98511736376392,
+        1,
+        -207.20399855973486
+      ],
+      "yaw": -0.962733956946082,
+      "scale": 1.1157945397511475
+    },
+    {
+      "name": "tree_01",
+      "category": "trees",
+      "pos": [
+        88.45955472613196,
+        1,
+        -392.53173842333166
+      ],
+      "yaw": 0.24823677411116174,
+      "scale": 0.948238700791984
+    },
+    {
+      "name": "tree_02",
+      "category": "trees",
+      "pos": [
+        99.13217637662365,
+        1,
+        -582.8135109766521
+      ],
+      "yaw": 0.012816526350903246,
+      "scale": 0.8844929774034817
+    },
+    {
+      "name": "tree_03",
+      "category": "trees",
+      "pos": [
+        -97.81182661632357,
+        1,
+        -694.8667011022325
+      ],
+      "yaw": -0.37174712188996395,
+      "scale": 1.169247843062113
+    },
+    {
+      "name": "tree_04",
+      "category": "trees",
+      "pos": [
+        -64.17745080097306,
+        1,
+        -1008.9844974201064
+      ],
+      "yaw": -0.16411229481567347,
+      "scale": 0.9238797694154015
+    },
+    {
+      "name": "tree_05",
+      "category": "trees",
+      "pos": [
+        66.98236973741787,
+        1,
+        38.213451287052735
+      ],
+      "yaw": -1.0942900762916845,
+      "scale": 1.0999105459624656
+    },
+    {
+      "name": "tree_06",
+      "category": "trees",
+      "pos": [
+        134.07860084965608,
+        1,
+        -88.63940471355778
+      ],
+      "yaw": 0.2074077376665242,
+      "scale": 0.8796917284086456
+    },
+    {
+      "name": "tree_07",
+      "category": "trees",
+      "pos": [
+        136.80352344075067,
+        1,
+        -366.9336713303465
+      ],
+      "yaw": 0.167872100993546,
+      "scale": 0.8903294537075558
+    },
+    {
+      "name": "tree_08",
+      "category": "trees",
+      "pos": [
+        -106.0029492555405,
+        1,
+        -590.5197893533878
+      ],
+      "yaw": -1.07728322016355,
+      "scale": 0.8579319066675687
+    },
+    {
+      "name": "tree_01",
+      "category": "trees",
+      "pos": [
+        -83.73871234190612,
+        1,
+        -748.1392754569666
+      ],
+      "yaw": 2.413828520131897,
+      "scale": 0.9848646974825729
+    },
+    {
+      "name": "tree_02",
+      "category": "trees",
+      "pos": [
+        -62.290808829842106,
+        1,
+        -887.1670522198252
+      ],
+      "yaw": 0.6758308246629414,
+      "scale": 1.1578365320108632
+    },
+    {
+      "name": "tree_03",
+      "category": "trees",
+      "pos": [
+        73.68294847653729,
+        1,
+        49.810175605487345
+      ],
+      "yaw": -0.629488822179193,
+      "scale": 1.1499119826467576
+    },
+    {
+      "name": "tree_04",
+      "category": "trees",
+      "pos": [
+        103.98972352709734,
+        1,
+        -169.74739150043976
+      ],
+      "yaw": -0.5608185036790458,
+      "scale": 0.9195026152978435
+    },
+    {
+      "name": "bush_05",
+      "category": "bushes",
+      "pos": [
+        130.6090934438587,
+        1,
+        -413.6990028349293
+      ],
+      "yaw": 1.7112949035865013,
+      "scale": 0.9377994924186785
+    },
+    {
+      "name": "bush_06",
+      "category": "bushes",
+      "pos": [
+        112.73045696162067,
+        1,
+        -608.6134821494686
+      ],
+      "yaw": -0.12867583145943762,
+      "scale": 0.9493435757274776
+    },
+    {
+      "name": "bush_07",
+      "category": "bushes",
+      "pos": [
+        81.87588441859106,
+        1,
+        -811.5145559679225
+      ],
+      "yaw": 1.4736586619726681,
+      "scale": 1.1310926423319891
+    },
+    {
+      "name": "bush_08",
+      "category": "bushes",
+      "pos": [
+        -79.31414368001315,
+        1,
+        -978.2967805643053
+      ],
+      "yaw": 1.6379299628710875,
+      "scale": 1.0310858404983905
+    },
+    {
+      "name": "bush_01",
+      "category": "bushes",
+      "pos": [
+        -129.6751822927706,
+        1,
+        105.55597450990626
+      ],
+      "yaw": 3.095012707468471,
+      "scale": 1.10065446588704
+    },
+    {
+      "name": "bush_02",
+      "category": "bushes",
+      "pos": [
+        120.11857692273549,
+        1,
+        -206.40529173971734
+      ],
+      "yaw": 0.3574827155405531,
+      "scale": 0.9276451718928409
+    },
+    {
+      "name": "bush_03",
+      "category": "bushes",
+      "pos": [
+        132.3005741889129,
+        1,
+        -309.682631473476
+      ],
+      "yaw": -0.6588113557400073,
+      "scale": 1.1616572415006965
+    },
+    {
+      "name": "bush_04",
+      "category": "bushes",
+      "pos": [
+        133.33378309681606,
+        1,
+        -566.7436065458182
+      ],
+      "yaw": 2.666197048157379,
+      "scale": 1.127658068432175
+    },
+    {
+      "name": "bush_05",
+      "category": "bushes",
+      "pos": [
+        83.04336145981881,
+        1,
+        -799.4481395760341
+      ],
+      "yaw": -2.7261466850270373,
+      "scale": 1.1162311244746022
+    },
+    {
+      "name": "bush_06",
+      "category": "bushes",
+      "pos": [
+        -87.45326194453214,
+        1,
+        -873.0847543238583
+      ],
+      "yaw": 1.0367324571984353,
+      "scale": 1.1505201022643683
+    },
+    {
+      "name": "bush_07",
+      "category": "bushes",
+      "pos": [
+        94.92820391734713,
+        1,
+        39.07792183281535
+      ],
+      "yaw": 1.5506717886421981,
+      "scale": 1.1248472241949126
+    },
+    {
+      "name": "bush_08",
+      "category": "bushes",
+      "pos": [
+        113.90290661851263,
+        1,
+        -86.59365627990678
+      ],
+      "yaw": 2.1929390524789563,
+      "scale": 1.1329275388069553
+    },
+    {
+      "name": "bush_01",
+      "category": "bushes",
+      "pos": [
+        62.03252044517538,
+        1,
+        -401.90541527305794
+      ],
+      "yaw": 2.2211506846959423,
+      "scale": 1.012503269604566
+    },
+    {
+      "name": "bush_02",
+      "category": "bushes",
+      "pos": [
+        131.64205389004277,
+        1,
+        -585.672690901062
+      ],
+      "yaw": 0.09459246861274906,
+      "scale": 1.1782075918900383
+    }
+  ],
+  "previews": [
+    "assets/day4/previews/map/topdown.png",
+    "assets/day4/previews/map/isometric.png",
+    "assets/day4/previews/map/village.png"
+  ],
+  "limitations": [
+    "Rojo model.json uses editable primitive visual stand-ins; Blender/FBX carry final modular mesh art.",
+    "No Studio playtest, runtime animal/pad creation, upload or publish performed.",
+    "Numeric QA is static geometry and lane clearance; device frame rate and live collisions require Studio."
+  ],
+  "foliage_budget_status": "PASS",
+  "foliage_budgets": {
+    "trees": [
+      100,
+      1800
+    ],
+    "bushes": [
+      100,
+      700
+    ],
+    "flowers": [
+      100,
+      700
+    ],
+    "mushrooms": [
+      100,
+      700
+    ]
+  },
+  "foliage_triangle_ranges": {
+    "trees": [
+      164,
+      620
+    ],
+    "bushes": [
+      524,
+      542
+    ],
+    "flowers": [
+      148,
+      444
+    ],
+    "mushrooms": [
+      152,
+      456
+    ]
+  },
+  "foliage_budget_verification": "assets/day4/map/foliage_budget_verification.json",
+  "delivery_verification": "superseded for foliage: assets/day4/map/foliage_budget_verification.json; non-foliage: assets/day4/map/delivery_verification.json"
+}

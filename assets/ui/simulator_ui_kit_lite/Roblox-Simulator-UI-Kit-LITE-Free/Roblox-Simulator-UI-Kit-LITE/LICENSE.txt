@@ -1,0 +1,24 @@
+Simulator UI Kit LITE - License
+Copyright (c) 2026 Clermont Pixel Co. All artwork is original.
+
+YOU MAY
+- Use the images in unlimited games and experiences you make, including Roblox experiences and commercial or monetized games
+  (game passes, developer products, ads, paid games).
+- Use them in your game's thumbnails, icons, trailers, videos, store pages and social posts promoting your game.
+- Edit, recolour, crop, resize and combine them with your own art.
+- Use them in client work, as long as the files go into the client's game and are not handed over as a separate asset pack.
+
+YOU MAY NOT
+- Resell, share, re-upload or redistribute the files (original or edited) as assets, templates, UI kits, icon packs,
+  "free models", Creator Store or Toolbox uploads, or as part of another asset bundle.
+- Upload the files as public Creator Store/Toolbox items or otherwise make them available for others to take.
+  (Uploading images to your own account so your game can use them is fine.)
+- Claim the artwork as your own design or register it as a trademark or logo.
+- Use the files to train AI or machine-learning models.
+
+Credit is appreciated but not required. Licence is per buyer (one developer or one small team).
+
+Not affiliated with, endorsed by or sponsored by Roblox Corporation. "Roblox" and "Roblox Studio" are trademarks of Roblox Corporation
+and are used here only to describe compatibility.
+Fonts used in baked labels: Luckiest Guy and Fredoka (SIL Open Font License); text is converted to outlines in the files.
+Provided as is, without warranty.

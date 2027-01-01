@@ -1,0 +1,118 @@
+{
+  "title": "ThrowShroom Day 4 — Delivery Manifest (final QA)",
+  "schema_version": 1,
+  "qa_verdict": "REJECT — budget ceilings failed; optimization and integration pending",
+  "qa_gate": {
+    "script": "assets/day4/scripts/validate_delivery.py",
+    "inventory": "assets/day4/validation_inventory.json",
+    "readme": "assets/day4/README.md",
+    "rerun": "python assets/day4/scripts/validate_delivery.py",
+    "self_test": "python assets/day4/scripts/validate_delivery.py --self-test",
+    "fail_count": 55,
+    "unverified_count": 6,
+    "pending_count": 3,
+    "minor_count": 1,
+    "note": "All 55 FAIL findings are explicit triangle-ceiling violations. No broad delivery success is claimed."
+  },
+  "species": {
+    "required": 30,
+    "actual": 30,
+    "appearances_required": 60,
+    "appearances_actual": 60,
+    "variants": ["Wild", "Briar"],
+    "rarity_distribution": {
+      "Common": 12, "Uncommon": 12, "Rare": 12, "Epic": 12, "Legendary": 12
+    },
+    "recipe": "assets/day4/AnimalParts.json",
+    "animals_manifest": "assets/day4/animals/manifest.json",
+    "rig_audit": "assets/day4/animals/rig-audit.json",
+    "parts_and_manifest_agree": true,
+    "body_contract": "every appearance contains a 'Body' part"
+  },
+  "animals": {
+    "blend_count": 60,
+    "fbx_count": 60,
+    "preview_count": 60,
+    "showcase_sheets": [
+      "assets/day4/previews/animals/contact-sheet.png",
+      "assets/day4/previews/animals/common-contact-sheet.png"
+    ],
+    "exports_dir": "assets/day4/exports/animals",
+    "previews_dir": "assets/day4/previews/animals",
+    "sources_dir": "assets/day4/animals",
+    "rig_totals": {
+      "armatures": 60,
+      "armatures_per_appearance": 1,
+      "actions": 420,
+      "actions_per_appearance": 7,
+      "weighted_meshes": 2030,
+      "total_meshes": 2030,
+      "rigid_weighting": "1.0 per vertex, one bone group per mesh"
+    },
+    "action_names": ["Idle", "Walk", "Hop", "Happy", "Hit", "BriarTransformation", "CollectionCelebration"],
+    "triangle_ceilings": {"small": 2000, "medium": 3500, "large": 5000, "legendary": 6000},
+    "triangle_budget_status": "FAILED / OPTIMIZATION PENDING: 55/60 appearances exceed ceilings (small 30, large 17, legendary 8); exact per-appearance values in validation_inventory.json",
+    "size_class_policy": "Default: named large species in validate_delivery.py use large; other non-legendaries use small; all Legendary species use legendary. Explicit animals/manifest.json sizeClassOverrides per species supported. No species uses medium by default.",
+    "triangle_max": 9732,
+    "triangle_max_appearance": "GoldenStag_Briar"
+  },
+  "animations": {
+    "template_fbx_count": 28,
+    "families": ["bird", "dragon", "hopper", "quadruped"],
+    "template_dir": "assets/day4/animations/qa",
+    "template_reimport": {
+      "file": "assets/day4/qa/qa_reimport.json",
+      "ok": 28,
+      "total": 28,
+      "motion_present": 28
+    },
+    "scope_note": "Roundtrip proof covers 4 template rigs ONLY. The 60 real-animal FBXs have NOT been reimported or Studio-tested."
+  },
+  "environment": {
+    "total": 76,
+    "categories": {
+      "trees": 8, "bushes": 8, "flowers": 12, "mushrooms": 6, "rocks": 5,
+      "fences": 4, "platforms": 4, "bridges": 5, "arches": 6, "signs": 6,
+      "gardens": 3, "houses": 3, "terrain": 6
+    },
+    "spec_tiles_alias": "terrain",
+    "blend_count": 76,
+    "fbx_count": 76,
+    "source_manifest": "assets/day4/map/asset_manifest.json",
+    "delivery_verification": "assets/day4/map/delivery_verification.json",
+    "sources_dir": "assets/day4/map/<category>/",
+    "exports_dirs": ["exports/map/<category>/", "assets/day4/exports/map/<category>/"],
+    "foliage_budget_status": "PENDING: flower_02=3108 tri exceeds 700 small-foliage guideline; simplification instructed, re-audit required"
+  },
+  "rojo_world": {
+    "canonical": "assets/day4/World.model.json",
+    "compatibility_copy": "World.model.json",
+    "compatibility_byte_identical": true,
+    "mesh_part_count": 0,
+    "part_count": 297,
+    "spawn_locations": 1,
+    "geometry": "editable primitive Part stand-ins; NO Blender meshes or MeshId references imported"
+  },
+  "source_backup": {
+    "path": "assets/day4/backups/gameplay/20261223-213056",
+    "status": "rollback point, NOT a copy of current root",
+    "files_identical": 1,
+    "files_diverged_from_root": 10,
+    "diverged": [
+      "Collection.client.luau", "CollectionService.luau", "DayOne.server.luau",
+      "ProfileData.luau", "ProfileStore.luau", "Throw.client.luau",
+      "default.project.json", "integration.test.luau", "persistence.test.luau", "test.luau"
+    ],
+    "absent_from_root": ["ARCHITECTURE.md"],
+    "qa_modified_root_files": false
+  },
+  "unverified": [
+    {"id": "studio_import", "claim": "Roblox Studio import of 60 real-animal FBX + 76 env FBX", "status": "NOT TESTED"},
+    {"id": "rig_final_in_roblox", "claim": "final rig successful in Roblox", "status": "NOT PROVEN: Blender-side audit only"},
+    {"id": "rabbit_wild_rerig", "claim": "Rabbit_Wild re-rigged", "status": "rerigged=false; pre-existing armature accepted on counts (preArmatures=1)"},
+    {"id": "primitive_vs_blender", "claim": "live Roblox map uses Blender meshes", "status": "FALSE: primitive Part stand-ins only, 0 MeshParts"},
+    {"id": "backup_is_current", "claim": "backup mirrors current root code", "status": "FALSE: 10 files diverged"},
+    {"id": "runtime_performance", "claim": "runtime/performance verified", "status": "NO RUNTIME TEST"},
+    {"id": "recipe_fidelity", "claim": "full visual fidelity in Part recipe", "status": "LIMITED: dragon membranes -> Block envelopes; shared anatomy; occasional low contrast"}
+  ]
+}

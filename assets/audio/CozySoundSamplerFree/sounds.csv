@@ -1,0 +1,51 @@
+file,formats,kind,duration_s,description,from_pack
+UI/ui_click_soft,WAV+OGG,one-shot,0.06,soft button click,Cozy UI SFX
+UI/ui_menu_open,WAV+OGG,one-shot,0.71,menu opening swish,Cozy UI SFX
+UI/ui_toggle_on,WAV+OGG,one-shot,0.07,toggle switched on,Cozy UI SFX
+UI/ui_coin,WAV+OGG,one-shot,0.32,single coin pickup,Cozy UI SFX
+UI/ui_confirm,WAV+OGG,one-shot,0.47,confirm / OK,Cozy UI SFX
+Farming/farm_hoe_dig,WAV+OGG,one-shot,0.09,hoe digging soil,Cozy Farming SFX
+Farming/farm_watering_can,WAV+OGG,one-shot,1.06,watering can pouring,Cozy Farming SFX
+Farming/farm_crop_pop,WAV+OGG,one-shot,0.08,crop pops out of the ground,Cozy Farming SFX
+Farming/farm_barn_door_open,WAV+OGG,one-shot,1.71,barn door sliding open,Cozy Farming SFX
+Farming/farm_chicken_cluck,WAV+OGG,one-shot,0.99,hen clucking,Cozy Farming SFX
+Kitchen/chopped_vegetable,WAV+OGG,one-shot,0.17,single chop on a wooden board,Cozy Kitchen & Cooking SFX
+Kitchen/cooking_sizzle_start,WAV+OGG,one-shot,0.98,food hits a hot pan,Cozy Kitchen & Cooking SFX
+Kitchen/pour_water_glass,WAV+OGG,one-shot,0.82,pouring water,Cozy Kitchen & Cooking SFX
+Kitchen/plate_set_down,WAV+OGG,one-shot,0.17,plate set down,Cozy Kitchen & Cooking SFX
+Kitchen/oven_open,WAV+OGG,one-shot,0.99,oven door opening,Cozy Kitchen & Cooking SFX
+Dialogue/dlg_kalimba_happy,WAV+OGG,one-shot,0.06,"soft kalimba voice, happy, bouncy",Cozy Dialogue Blips
+Dialogue/dlg_marimba_happy,WAV+OGG,one-shot,0.07,"warm wooden marimba voice, happy, bouncy",Cozy Dialogue Blips
+Dialogue/dlg_ocarina_happy,WAV+OGG,one-shot,0.08,"breathy ocarina voice, happy, bouncy",Cozy Dialogue Blips
+Dialogue/dlg_feltpiano_happy,WAV+OGG,one-shot,0.05,"muted felt piano voice, happy, bouncy",Cozy Dialogue Blips
+Dialogue/dlg_bubble_happy,WAV+OGG,one-shot,0.07,"round bubbly voice (procedural), happy, bouncy",Cozy Dialogue Blips
+Footsteps/step_grass_walk,WAV+OGG,one-shot,0.10,walking step on grass,Cozy Footsteps & Foley
+Footsteps/step_wood_walk,WAV+OGG,one-shot,0.10,walking step on wood,Cozy Footsteps & Foley
+Footsteps/step_stone_walk,WAV+OGG,one-shot,0.07,walking step on stone,Cozy Footsteps & Foley
+Footsteps/step_snow_walk,WAV+OGG,one-shot,0.09,walking step on snow,Cozy Footsteps & Foley
+Footsteps/cloth_rustle,WAV+OGG,one-shot,0.84,cloth rustle,Cozy Footsteps & Foley
+Critters/pet_cat_meow,WAV+OGG,one-shot,0.92,soft cat meow,Cozy Critters & Pets SFX
+Critters/pet_dog_bark_small,WAV+OGG,one-shot,0.52,small friendly bark,Cozy Critters & Pets SFX
+Critters/bird_songbird,WAV+OGG,one-shot,0.91,songbird call,Cozy Critters & Pets SFX
+Critters/farm_chicken,WAV+OGG,one-shot,1.09,chicken clucking,Cozy Critters & Pets SFX
+Critters/fantasy_creature_happy,WAV+OGG,one-shot,0.94,cute creature happy coo,Cozy Critters & Pets SFX
+Magic/spell_cast_soft,WAV+OGG,one-shot,1.11,soft spell cast,Cozy Magic & Sparkle SFX
+Magic/potion_bubble,WAV+OGG,one-shot,2.35,potion bubbling,Cozy Magic & Sparkle SFX
+Magic/sparkle_collect,WAV+OGG,one-shot,0.69,collecting a sparkle,Cozy Magic & Sparkle SFX
+Magic/heal_soft,WAV+OGG,one-shot,1.24,gentle heal,Cozy Magic & Sparkle SFX
+Magic/level_up,WAV+OGG,one-shot,2.08,level up,Cozy Magic & Sparkle SFX
+Fishing/tool_rod_cast,WAV+OGG,one-shot,1.10,rod cast,Cozy Fishing & Water SFX
+Fishing/bobber_plop,WAV+OGG,one-shot,0.15,bobber lands,Cozy Fishing & Water SFX
+Fishing/fish_catch_jingle,WAV+OGG,one-shot,2.50,catch jingle,Cozy Fishing & Water SFX
+Fishing/splash_small,WAV+OGG,one-shot,0.08,small splash,Cozy Fishing & Water SFX
+Fishing/boat_row,WAV+OGG,one-shot,2.86,rowing,Cozy Fishing & Water SFX
+Winter/snow_step,WAV+OGG,one-shot,0.08,footstep in snow,Cozy Winter & Holiday SFX
+Winter/bell_sleigh_shake,WAV+OGG,one-shot,1.67,sleigh bells shake,Cozy Winter & Holiday SFX
+Winter/gift_unwrap,WAV+OGG,one-shot,1.21,unwrapping a gift,Cozy Winter & Holiday SFX
+Winter/fire_log_add,WAV+OGG,one-shot,1.33,adding a log,Cozy Winter & Holiday SFX
+Winter/jingle_holiday_happy,WAV+OGG,one-shot,3.00,holiday jingle (happy),Cozy Winter & Holiday SFX
+Ambience/amb_rain_window,OGG,loop,27.20,rain on a window,Cozy Ambience Loops
+Ambience/amb_cafe,OGG,loop,27.20,cafe,Cozy Ambience Loops
+Ambience/amb_beach,OGG,loop,27.20,beach,Cozy Ambience Loops
+Ambience/amb_forest_night,OGG,loop,27.20,forest night,Cozy Ambience Loops
+Ambience/amb_spring_day,OGG,loop,27.20,spring day,Cozy Ambience Loops

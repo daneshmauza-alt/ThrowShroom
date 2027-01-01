@@ -1,26 +1,38 @@
 {
-  "name": "ThrowShroom",
+  "name": "Throw Shroom - Padang Tunas",
   "tree": {
     "$className": "DataModel",
-    "ServerScriptService": {
-      "$className": "ServerScriptService",
-      "$path": "src/server",
-      "$ignoreUnknownInstances": true
-    },
-    "StarterPlayer": {
-      "$className": "StarterPlayer",
-      "StarterPlayerScripts": {
-        "$className": "StarterPlayerScripts",
-        "$path": "src/client",
-        "$ignoreUnknownInstances": true
-      }
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": true,
+        "StreamingMinRadius": 128,
+        "StreamingTargetRadius": 256
+      },
+      "World": { "$path": "World.model.json" },
+      "Kebun": { "$className": "Part", "$properties": { "Anchored": true, "Size": [7, 1, 5], "CFrame": [-6, 1.5, 10, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Material": "Ground", "Color": [0.38, 0.28, 0.19] } },
+      "Meadow": { "$className": "Part", "$properties": { "Anchored": true, "Shape": "Ball", "Size": [21, 1.5, 21], "CFrame": [0, 1, -16, 1, 0, 0, 0, 1, 0, 0, 0, 1], "Color": [0.57, 0.73, 0.36], "Material": "Grass" } }
     },
     "ReplicatedStorage": {
-      "$className": "ReplicatedStorage",
-      "Shared": {
-        "$className": "Folder",
-        "$path": "src/shared",
-        "$ignoreUnknownInstances": true
+      "Lempar": { "$className": "RemoteEvent" },
+      "ThrowRules": { "$path": "ThrowRules.luau" },
+      "SporeVFX": { "$path": "SporeVFX.luau" },
+      "AnimalConfig": { "$path": "AnimalConfig.luau" }
+    },
+    "ServerScriptService": {
+      "PadangTunas": { "$path": "DayOne.server.luau" },
+      "CollectionService": { "$path": "CollectionService.luau" },
+      "ProfileStore": { "$path": "ProfileStore.luau" },
+      "ProfileData": { "$path": "ProfileData.luau" },
+      "DataConfig": { "$path": "DataConfig.luau" },
+      "AnimalWorld": { "$path": "AnimalWorld.luau" },
+      "AnimalRecipes": { "$path": "AnimalRecipes.luau" }
+    },
+    "StarterGui": { "CollectionUI": { "$path": "CollectionUI.model.json" } },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "LemparBriar": { "$path": "Throw.client.luau" },
+        "CollectionController": { "$path": "Collection.client.luau" },
+        "AnimalMotion": { "$path": "AnimalMotion.client.luau" }
       }
     }
   }

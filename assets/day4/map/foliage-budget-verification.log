@@ -1,0 +1,688 @@
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+FBX version: 7400
+{
+  "status": "PASS",
+  "scope": "trees, bushes, flowers and mushrooms",
+  "budgets": {
+    "trees": [
+      100,
+      1800
+    ],
+    "bushes": [
+      100,
+      700
+    ],
+    "flowers": [
+      100,
+      700
+    ],
+    "mushrooms": [
+      100,
+      700
+    ]
+  },
+  "render_performed": false,
+  "backup": "assets/day4/map/_backup_pre_foliage_budget",
+  "foliage": [
+    {
+      "name": "tree_01",
+      "category": "trees",
+      "previous_triangles": 572,
+      "current_triangles": 572,
+      "minimum": 100,
+      "maximum": 1800,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "tree_02",
+      "category": "trees",
+      "previous_triangles": 620,
+      "current_triangles": 620,
+      "minimum": 100,
+      "maximum": 1800,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "tree_03",
+      "category": "trees",
+      "previous_triangles": 308,
+      "current_triangles": 308,
+      "minimum": 100,
+      "maximum": 1800,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "tree_04",
+      "category": "trees",
+      "previous_triangles": 164,
+      "current_triangles": 164,
+      "minimum": 100,
+      "maximum": 1800,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "tree_05",
+      "category": "trees",
+      "previous_triangles": 572,
+      "current_triangles": 572,
+      "minimum": 100,
+      "maximum": 1800,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "tree_06",
+      "category": "trees",
+      "previous_triangles": 620,
+      "current_triangles": 620,
+      "minimum": 100,
+      "maximum": 1800,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "tree_07",
+      "category": "trees",
+      "previous_triangles": 572,
+      "current_triangles": 572,
+      "minimum": 100,
+      "maximum": 1800,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "tree_08",
+      "category": "trees",
+      "previous_triangles": 164,
+      "current_triangles": 164,
+      "minimum": 100,
+      "maximum": 1800,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "bush_01",
+      "category": "bushes",
+      "previous_triangles": 584,
+      "current_triangles": 524,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "bush_02",
+      "category": "bushes",
+      "previous_triangles": 1088,
+      "current_triangles": 542,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "bush_03",
+      "category": "bushes",
+      "previous_triangles": 584,
+      "current_triangles": 524,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "bush_04",
+      "category": "bushes",
+      "previous_triangles": 1088,
+      "current_triangles": 542,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "bush_05",
+      "category": "bushes",
+      "previous_triangles": 584,
+      "current_triangles": 524,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "bush_06",
+      "category": "bushes",
+      "previous_triangles": 1088,
+      "current_triangles": 542,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "bush_07",
+      "category": "bushes",
+      "previous_triangles": 584,
+      "current_triangles": 524,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "bush_08",
+      "category": "bushes",
+      "previous_triangles": 1088,
+      "current_triangles": 542,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_01",
+      "category": "flowers",
+      "previous_triangles": 2072,
+      "current_triangles": 296,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_02",
+      "category": "flowers",
+      "previous_triangles": 3108,
+      "current_triangles": 444,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_03",
+      "category": "flowers",
+      "previous_triangles": 1036,
+      "current_triangles": 148,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_04",
+      "category": "flowers",
+      "previous_triangles": 2072,
+      "current_triangles": 296,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_05",
+      "category": "flowers",
+      "previous_triangles": 3108,
+      "current_triangles": 444,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_06",
+      "category": "flowers",
+      "previous_triangles": 1036,
+      "current_triangles": 148,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_07",
+      "category": "flowers",
+      "previous_triangles": 2072,
+      "current_triangles": 296,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_08",
+      "category": "flowers",
+      "previous_triangles": 3108,
+      "current_triangles": 444,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_09",
+      "category": "flowers",
+      "previous_triangles": 1036,
+      "current_triangles": 148,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_10",
+      "category": "flowers",
+      "previous_triangles": 2072,
+      "current_triangles": 296,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_11",
+      "category": "flowers",
+      "previous_triangles": 3108,
+      "current_triangles": 444,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "flower_12",
+      "category": "flowers",
+      "previous_triangles": 1036,
+      "current_triangles": 148,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "mushroom_01",
+      "category": "mushrooms",
+      "previous_triangles": 1408,
+      "current_triangles": 304,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "mushroom_02",
+      "category": "mushrooms",
+      "previous_triangles": 2112,
+      "current_triangles": 456,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "mushroom_03",
+      "category": "mushrooms",
+      "previous_triangles": 704,
+      "current_triangles": 152,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "mushroom_04",
+      "category": "mushrooms",
+      "previous_triangles": 1408,
+      "current_triangles": 304,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "mushroom_05",
+      "category": "mushrooms",
+      "previous_triangles": 2112,
+      "current_triangles": 456,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    },
+    {
+      "name": "mushroom_06",
+      "category": "mushrooms",
+      "previous_triangles": 704,
+      "current_triangles": 152,
+      "minimum": 100,
+      "maximum": 700,
+      "boundary_edges": 0,
+      "pass": true
+    }
+  ],
+  "master_reopen": {
+    "mesh_objects": 959,
+    "vertices": 29031,
+    "triangles": 54226,
+    "boundary_edges": 0,
+    "reopened": true,
+    "collection_instances": 110,
+    "missing_instance_collections": [],
+    "external_libraries": 0
+  },
+  "master_foliage_collections": {
+    "trees": [
+      {
+        "name": "tree_01",
+        "present": true,
+        "triangles": 572,
+        "manifest_triangles": 572,
+        "pass": true
+      },
+      {
+        "name": "tree_02",
+        "present": true,
+        "triangles": 620,
+        "manifest_triangles": 620,
+        "pass": true
+      },
+      {
+        "name": "tree_03",
+        "present": true,
+        "triangles": 308,
+        "manifest_triangles": 308,
+        "pass": true
+      },
+      {
+        "name": "tree_04",
+        "present": true,
+        "triangles": 164,
+        "manifest_triangles": 164,
+        "pass": true
+      },
+      {
+        "name": "tree_05",
+        "present": true,
+        "triangles": 572,
+        "manifest_triangles": 572,
+        "pass": true
+      },
+      {
+        "name": "tree_06",
+        "present": true,
+        "triangles": 620,
+        "manifest_triangles": 620,
+        "pass": true
+      },
+      {
+        "name": "tree_07",
+        "present": true,
+        "triangles": 572,
+        "manifest_triangles": 572,
+        "pass": true
+      },
+      {
+        "name": "tree_08",
+        "present": true,
+        "triangles": 164,
+        "manifest_triangles": 164,
+        "pass": true
+      }
+    ],
+    "bushes": [
+      {
+        "name": "bush_01",
+        "present": true,
+        "triangles": 524,
+        "manifest_triangles": 524,
+        "pass": true
+      },
+      {
+        "name": "bush_02",
+        "present": true,
+        "triangles": 542,
+        "manifest_triangles": 542,
+        "pass": true
+      },
+      {
+        "name": "bush_03",
+        "present": true,
+        "triangles": 524,
+        "manifest_triangles": 524,
+        "pass": true
+      },
+      {
+        "name": "bush_04",
+        "present": true,
+        "triangles": 542,
+        "manifest_triangles": 542,
+        "pass": true
+      },
+      {
+        "name": "bush_05",
+        "present": true,
+        "triangles": 524,
+        "manifest_triangles": 524,
+        "pass": true
+      },
+      {
+        "name": "bush_06",
+        "present": true,
+        "triangles": 542,
+        "manifest_triangles": 542,
+        "pass": true
+      },
+      {
+        "name": "bush_07",
+        "present": true,
+        "triangles": 524,
+        "manifest_triangles": 524,
+        "pass": true
+      },
+      {
+        "name": "bush_08",
+        "present": true,
+        "triangles": 542,
+        "manifest_triangles": 542,
+        "pass": true
+      }
+    ],
+    "flowers": [
+      {
+        "name": "flower_01",
+        "present": true,
+        "triangles": 296,
+        "manifest_triangles": 296,
+        "pass": true
+      },
+      {
+        "name": "flower_02",
+        "present": true,
+        "triangles": 444,
+        "manifest_triangles": 444,
+        "pass": true
+      },
+      {
+        "name": "flower_03",
+        "present": true,
+        "triangles": 148,
+        "manifest_triangles": 148,
+        "pass": true
+      },
+      {
+        "name": "flower_04",
+        "present": true,
+        "triangles": 296,
+        "manifest_triangles": 296,
+        "pass": true
+      },
+      {
+        "name": "flower_05",
+        "present": true,
+        "triangles": 444,
+        "manifest_triangles": 444,
+        "pass": true
+      },
+      {
+        "name": "flower_06",
+        "present": true,
+        "triangles": 148,
+        "manifest_triangles": 148,
+        "pass": true
+      },
+      {
+        "name": "flower_07",
+        "present": true,
+        "triangles": 296,
+        "manifest_triangles": 296,
+        "pass": true
+      },
+      {
+        "name": "flower_08",
+        "present": true,
+        "triangles": 444,
+        "manifest_triangles": 444,
+        "pass": true
+      },
+      {
+        "name": "flower_09",
+        "present": true,
+        "triangles": 148,
+        "manifest_triangles": 148,
+        "pass": true
+      },
+      {
+        "name": "flower_10",
+        "present": true,
+        "triangles": 296,
+        "manifest_triangles": 296,
+        "pass": true
+      },
+      {
+        "name": "flower_11",
+        "present": true,
+        "triangles": 444,
+        "manifest_triangles": 444,
+        "pass": true
+      },
+      {
+        "name": "flower_12",
+        "present": true,
+        "triangles": 148,
+        "manifest_triangles": 148,
+        "pass": true
+      }
+    ],
+    "mushrooms": [
+      {
+        "name": "mushroom_01",
+        "present": true,
+        "triangles": 304,
+        "manifest_triangles": 304,
+        "pass": true
+      },
+      {
+        "name": "mushroom_02",
+        "present": true,
+        "triangles": 456,
+        "manifest_triangles": 456,
+        "pass": true
+      },
+      {
+        "name": "mushroom_03",
+        "present": true,
+        "triangles": 152,
+        "manifest_triangles": 152,
+        "pass": true
+      },
+      {
+        "name": "mushroom_04",
+        "present": true,
+        "triangles": 304,
+        "manifest_triangles": 304,
+        "pass": true
+      },
+      {
+        "name": "mushroom_05",
+        "present": true,
+        "triangles": 456,
+        "manifest_triangles": 456,
+        "pass": true
+      },
+      {
+        "name": "mushroom_06",
+        "present": true,
+        "triangles": 152,
+        "manifest_triangles": 152,
+        "pass": true
+      }
+    ]
+  },
+  "representative_fbx_imports": [
+    {
+      "mesh_objects": 7,
+      "vertices": 324,
+      "triangles": 620,
+      "boundary_edges": 0,
+      "name": "tree_02",
+      "path": "assets/day4/exports/map/trees/tree_02.fbx",
+      "manifest_triangles": 620,
+      "minimum": 100,
+      "maximum": 1800,
+      "pass": true
+    },
+    {
+      "mesh_objects": 7,
+      "vertices": 285,
+      "triangles": 542,
+      "boundary_edges": 0,
+      "name": "bush_02",
+      "path": "assets/day4/exports/map/bushes/bush_02.fbx",
+      "manifest_triangles": 542,
+      "minimum": 100,
+      "maximum": 700,
+      "pass": true
+    },
+    {
+      "mesh_objects": 21,
+      "vertices": 264,
+      "triangles": 444,
+      "boundary_edges": 0,
+      "name": "flower_02",
+      "path": "assets/day4/exports/map/flowers/flower_02.fbx",
+      "manifest_triangles": 444,
+      "minimum": 100,
+      "maximum": 700,
+      "pass": true
+    },
+    {
+      "mesh_objects": 15,
+      "vertices": 258,
+      "triangles": 456,
+      "boundary_edges": 0,
+      "name": "mushroom_02",
+      "path": "assets/day4/exports/map/mushrooms/mushroom_02.fbx",
+      "manifest_triangles": 456,
+      "minimum": 100,
+      "maximum": 700,
+      "pass": true
+    }
+  ],
+  "limits": [
+    "Foliage budget PASS does not assert every other asset category is within a vegetation budget.",
+    "No new preview render or Studio playtest performed.",
+    "Roblox Rojo map remains primitive stand-ins; optimized Blender geometry is in master and FBX exports."
+  ]
+}
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:34:15)
+Read blend: "D:\RobloxProjects\ThrowShroom\assets\day4\PadangTunas_Master.blend"
+
+Blender quit
+

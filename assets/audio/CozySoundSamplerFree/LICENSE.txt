@@ -1,0 +1,13 @@
+Cozy Sound Sampler (Free) - License
+
+You may use these sounds and music tracks in personal and commercial projects
+(games, apps, videos, streams), modified or unmodified. Credit is appreciated but not required.
+
+You may NOT resell, redistribute or share the files on their own or as part of another
+sound pack, music library or asset collection, even if modified.
+
+AI disclosure: the sounds and music were generated with Stable Audio 3 by Stability AI
+(Stability AI Community License) running locally, then selected, trimmed, looped,
+normalized and quality-checked. The Stability AI Community License allows commercial use
+of outputs for creators with less than USD 1M annual revenue;
+see https://stability.ai/community-license-agreement

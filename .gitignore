@@ -1,15 +1,6 @@
-# Rojo output
-/*.rbxl
-/*.rbxlx
-*.rbxl.lock
-*.rbxlx.lock
-/sourcemap.json
-
-# Installed Wally packages
-/Packages/
-/DevPackages/
-/ServerPackages/
-
-# OS metadata
-.DS_Store
-Thumbs.db
+__pycache__/
+*.pyc
+*.lock
+*.blend1
+assets/day4/backups/
+assets/day4/map/_backup_*/
