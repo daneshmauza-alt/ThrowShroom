@@ -92,19 +92,19 @@ local function station(name, x, z, firstSpecies)
 	return {
 		Name = name,
 		Pad = { x, 1.3, z },
-		Garden = { x - 7, 1.5, z + 7 },
-		Meadow = { x, 1, z - 18 },
+		Garden = { x + Config.GardenOffsetX, 1.5, z + Config.GardenOffsetZ },
+		Meadow = { x, 1, z - Config.TargetNorth },
 		FirstSpecies = firstSpecies,
 	}
 end
 
 Config.Stations = {
 	station("Starter", 0, 2, 1),
-	station("Habitat1", 44, -145, 6),
-	station("Habitat2", -44, -345, 11),
-	station("Habitat3", 44, -545, 16),
-	station("Habitat4", -44, -745, 21),
-	station("Habitat5", 44, -945, 26),
+	station("Habitat1", 10, -118, 6),
+	station("Habitat2", -10, -406, 11),
+	station("Habitat3", 10, -694, 16),
+	station("Habitat4", -10, -982, 21),
+	station("Habitat5", 10, -1270, 26),
 }
 Config.SpawnOffsets = { { 0, 0 }, { -5, -2 }, { 5, -2 }, { -5, 3 }, { 5, 3 } }
 
